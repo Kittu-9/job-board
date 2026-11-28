@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:00:02Z",
+ "generated_at": "2026-11-28T20:17:34Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 310,
+   "jobs": 309,
    "error": null,
    "fetched": 575,
    "matched": 482,
-   "restricted_removed": 120,
+   "restricted_removed": 122,
    "unscreened": 0,
-   "listed": 310
+   "listed": 309
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -214,7 +214,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
   },
   {
    "name": "Tesla",
@@ -374,7 +374,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/jobs"
   },
   {
    "name": "Salesforce",
@@ -479,7 +479,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs"
   },
   {
    "name": "Cognizant",
@@ -517,14 +517,9 @@
    "careers_url": "https://careers.expediagroup.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 14,
-   "error": null,
-   "fetched": 37,
-   "matched": 20,
-   "restricted_removed": 0,
-   "unscreened": 12,
-   "listed": 14
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
   },
   {
    "name": "DoorDash",
@@ -574,7 +569,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs"
   },
   {
    "name": "FIS",
@@ -1300,7 +1295,7 @@
    "state": "ok",
    "jobs": 23,
    "error": null,
-   "fetched": 108,
+   "fetched": 109,
    "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
