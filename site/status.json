@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:39:43Z",
+ "generated_at": "2026-11-29T20:41:05Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 309,
+   "jobs": 310,
    "error": null,
    "fetched": 575,
    "matched": 482,
    "restricted_removed": 122,
    "unscreened": 0,
-   "listed": 309
+   "listed": 310
   },
   {
    "name": "Walmart",
@@ -72,9 +72,14 @@
    "careers_url": "https://careers.geico.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 8,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://geico.wd1.myworkdayjobs.com/wday/cxs/geico/External/jobs"
+   "state": "ok",
+   "jobs": 3,
+   "error": null,
+   "fetched": 14,
+   "matched": 3,
+   "restricted_removed": 0,
+   "unscreened": 3,
+   "listed": 3
   },
   {
    "name": "Microsoft (incl. LinkedIn)",
@@ -598,13 +603,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 18,
+   "jobs": 17,
    "error": null,
-   "fetched": 290,
-   "matched": 20,
+   "fetched": 289,
+   "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 18
+   "listed": 17
   },
   {
    "name": "Palo Alto Networks",
@@ -1135,7 +1140,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 876,
+   "fetched": 877,
    "matched": 277,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1280,7 +1285,7 @@
    "state": "ok",
    "jobs": 42,
    "error": null,
-   "fetched": 121,
+   "fetched": 122,
    "matched": 46,
    "restricted_removed": 3,
    "unscreened": 0,
