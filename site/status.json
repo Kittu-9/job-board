@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:17:34Z",
+ "generated_at": "2026-11-29T07:39:43Z",
  "companies": [
   {
    "name": "Amazon",
@@ -1148,13 +1148,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 133,
+   "jobs": 134,
    "error": null,
    "fetched": 889,
    "matched": 236,
    "restricted_removed": 10,
    "unscreened": 0,
-   "listed": 133
+   "listed": 134
   },
   {
    "name": "Stripe",
