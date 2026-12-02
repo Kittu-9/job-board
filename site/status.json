@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:31:20Z",
+ "generated_at": "2026-12-02T02:58:08Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 315,
+   "jobs": 312,
    "error": null,
-   "fetched": 577,
+   "fetched": 580,
    "matched": 483,
-   "restricted_removed": 118,
+   "restricted_removed": 117,
    "unscreened": 0,
-   "listed": 315
+   "listed": 312
   },
   {
    "name": "Walmart",
@@ -72,14 +72,9 @@
    "careers_url": "https://careers.geico.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 3,
-   "error": null,
-   "fetched": 14,
-   "matched": 3,
-   "restricted_removed": 0,
-   "unscreened": 0,
-   "listed": 3
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://geico.wd1.myworkdayjobs.com/wday/cxs/geico/External/jobs"
   },
   {
    "name": "Microsoft (incl. LinkedIn)",
@@ -533,13 +528,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 58,
+   "jobs": 57,
    "error": null,
-   "fetched": 392,
-   "matched": 58,
+   "fetched": 391,
+   "matched": 57,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 58
+   "listed": 57
   },
   {
    "name": "ServiceNow",
@@ -548,13 +543,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 76,
+   "jobs": 78,
    "error": null,
    "fetched": 522,
-   "matched": 112,
+   "matched": 115,
    "restricted_removed": 4,
-   "unscreened": 32,
-   "listed": 76
+   "unscreened": 35,
+   "listed": 78
   },
   {
    "name": "DXC Technology",
@@ -603,13 +598,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 17,
+   "jobs": 18,
    "error": null,
-   "fetched": 300,
-   "matched": 19,
+   "fetched": 304,
+   "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 17
+   "listed": 18
   },
   {
    "name": "Palo Alto Networks",
@@ -1138,13 +1133,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 245,
+   "jobs": 244,
    "error": null,
-   "fetched": 865,
-   "matched": 271,
+   "fetched": 863,
+   "matched": 270,
    "restricted_removed": 4,
    "unscreened": 0,
-   "listed": 245
+   "listed": 244
   },
   {
    "name": "Databricks",
@@ -1153,13 +1148,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 134,
+   "jobs": 132,
    "error": null,
-   "fetched": 881,
-   "matched": 236,
+   "fetched": 886,
+   "matched": 233,
    "restricted_removed": 10,
    "unscreened": 0,
-   "listed": 134
+   "listed": 132
   },
   {
    "name": "Stripe",
@@ -1170,7 +1165,7 @@
    "state": "ok",
    "jobs": 93,
    "error": null,
-   "fetched": 769,
+   "fetched": 765,
    "matched": 116,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1183,13 +1178,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 156,
+   "jobs": 157,
    "error": null,
-   "fetched": 630,
-   "matched": 170,
+   "fetched": 634,
+   "matched": 171,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 156
+   "listed": 157
   },
   {
    "name": "Crusoe",
@@ -1198,13 +1193,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 40,
+   "jobs": 38,
    "error": null,
-   "fetched": 298,
-   "matched": 40,
+   "fetched": 291,
+   "matched": 38,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 40
+   "listed": 38
   },
   {
    "name": "Scale AI",
@@ -1213,13 +1208,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 30,
+   "jobs": 31,
    "error": null,
-   "fetched": 157,
+   "fetched": 160,
    "matched": 47,
    "restricted_removed": 11,
    "unscreened": 0,
-   "listed": 30
+   "listed": 31
   },
   {
    "name": "Notion",
@@ -1230,7 +1225,7 @@
    "state": "ok",
    "jobs": 23,
    "error": null,
-   "fetched": 177,
+   "fetched": 179,
    "matched": 24,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1270,7 +1265,7 @@
    "state": "ok",
    "jobs": 41,
    "error": null,
-   "fetched": 133,
+   "fetched": 131,
    "matched": 41,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1285,9 +1280,9 @@
    "state": "ok",
    "jobs": 43,
    "error": null,
-   "fetched": 118,
-   "matched": 47,
-   "restricted_removed": 3,
+   "fetched": 119,
+   "matched": 46,
+   "restricted_removed": 2,
    "unscreened": 0,
    "listed": 43
   },
@@ -1300,7 +1295,7 @@
    "state": "ok",
    "jobs": 20,
    "error": null,
-   "fetched": 106,
+   "fetched": 107,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1325,7 +1320,7 @@
    "state": "ok",
    "jobs": 61,
    "error": null,
-   "fetched": 148,
+   "fetched": 146,
    "matched": 63,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1340,7 +1335,7 @@
    "state": "ok",
    "jobs": 22,
    "error": null,
-   "fetched": 86,
+   "fetched": 84,
    "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1368,13 +1363,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 20,
+   "jobs": 21,
    "error": null,
-   "fetched": 82,
-   "matched": 20,
+   "fetched": 83,
+   "matched": 21,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 20
+   "listed": 21
   },
   {
    "name": "Baseten",
@@ -1385,7 +1380,7 @@
    "state": "ok",
    "jobs": 34,
    "error": null,
-   "fetched": 109,
+   "fetched": 108,
    "matched": 35,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1443,13 +1438,13 @@
    "feed": "greenhouse",
    "verified": true,
    "state": "ok",
-   "jobs": 11,
+   "jobs": 12,
    "error": null,
    "fetched": 66,
-   "matched": 11,
+   "matched": 12,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 11
+   "listed": 12
   },
   {
    "name": "Apollo.io",
@@ -1460,7 +1455,7 @@
    "state": "ok",
    "jobs": 9,
    "error": null,
-   "fetched": 41,
+   "fetched": 39,
    "matched": 9,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1475,8 +1470,8 @@
    "state": "ok",
    "jobs": 19,
    "error": null,
-   "fetched": 80,
-   "matched": 22,
+   "fetched": 81,
+   "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 19
@@ -1505,7 +1500,7 @@
    "state": "ok",
    "jobs": 23,
    "error": null,
-   "fetched": 55,
+   "fetched": 53,
    "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
