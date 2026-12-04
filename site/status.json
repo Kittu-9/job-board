@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:01:40Z",
+ "generated_at": "2026-12-04T20:58:25Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 316,
+   "jobs": 315,
    "error": null,
-   "fetched": 583,
-   "matched": 487,
-   "restricted_removed": 117,
+   "fetched": 582,
+   "matched": 485,
+   "restricted_removed": 115,
    "unscreened": 0,
-   "listed": 316
+   "listed": 315
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -517,9 +517,14 @@
    "careers_url": "https://careers.expediagroup.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 14,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs"
+   "state": "ok",
+   "jobs": 13,
+   "error": null,
+   "fetched": 32,
+   "matched": 17,
+   "restricted_removed": 0,
+   "unscreened": 11,
+   "listed": 13
   },
   {
    "name": "DoorDash",
@@ -530,7 +535,7 @@
    "state": "ok",
    "jobs": 56,
    "error": null,
-   "fetched": 400,
+   "fetched": 399,
    "matched": 56,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -600,7 +605,7 @@
    "state": "ok",
    "jobs": 18,
    "error": null,
-   "fetched": 306,
+   "fetched": 307,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -630,7 +635,7 @@
    "state": "ok",
    "jobs": 65,
    "error": null,
-   "fetched": 219,
+   "fetched": 218,
    "matched": 100,
    "restricted_removed": 1,
    "unscreened": 20,
@@ -1135,8 +1140,8 @@
    "state": "ok",
    "jobs": 248,
    "error": null,
-   "fetched": 885,
-   "matched": 274,
+   "fetched": 883,
+   "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
    "listed": 248
@@ -1150,8 +1155,8 @@
    "state": "ok",
    "jobs": 130,
    "error": null,
-   "fetched": 857,
-   "matched": 225,
+   "fetched": 848,
+   "matched": 212,
    "restricted_removed": 10,
    "unscreened": 0,
    "listed": 130
@@ -1163,13 +1168,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 89,
+   "jobs": 88,
    "error": null,
-   "fetched": 761,
-   "matched": 110,
+   "fetched": 750,
+   "matched": 107,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 89
+   "listed": 88
   },
   {
    "name": "Anthropic",
@@ -1178,13 +1183,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 159,
+   "jobs": 161,
    "error": null,
-   "fetched": 648,
-   "matched": 174,
+   "fetched": 657,
+   "matched": 175,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 159
+   "listed": 161
   },
   {
    "name": "Crusoe",
@@ -1195,7 +1200,7 @@
    "state": "ok",
    "jobs": 37,
    "error": null,
-   "fetched": 292,
+   "fetched": 294,
    "matched": 37,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1208,13 +1213,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 31,
+   "jobs": 30,
    "error": null,
-   "fetched": 162,
-   "matched": 47,
+   "fetched": 161,
+   "matched": 46,
    "restricted_removed": 11,
    "unscreened": 0,
-   "listed": 31
+   "listed": 30
   },
   {
    "name": "Notion",
@@ -1225,8 +1230,8 @@
    "state": "ok",
    "jobs": 24,
    "error": null,
-   "fetched": 177,
-   "matched": 25,
+   "fetched": 176,
+   "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 24
@@ -1240,7 +1245,7 @@
    "state": "ok",
    "jobs": 36,
    "error": null,
-   "fetched": 179,
+   "fetched": 178,
    "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1263,13 +1268,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 56,
+   "jobs": 45,
    "error": null,
-   "fetched": 143,
-   "matched": 56,
+   "fetched": 137,
+   "matched": 45,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 56
+   "listed": 45
   },
   {
    "name": "Cohere",
@@ -1280,7 +1285,7 @@
    "state": "ok",
    "jobs": 38,
    "error": null,
-   "fetched": 113,
+   "fetched": 114,
    "matched": 41,
    "restricted_removed": 2,
    "unscreened": 0,
@@ -1363,13 +1368,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 21,
+   "jobs": 22,
    "error": null,
    "fetched": 83,
-   "matched": 21,
+   "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 21
+   "listed": 22
   },
   {
    "name": "Baseten",
@@ -1380,8 +1385,8 @@
    "state": "ok",
    "jobs": 34,
    "error": null,
-   "fetched": 108,
-   "matched": 35,
+   "fetched": 109,
+   "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 34
@@ -1440,7 +1445,7 @@
    "state": "ok",
    "jobs": 12,
    "error": null,
-   "fetched": 69,
+   "fetched": 67,
    "matched": 12,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1480,7 +1485,7 @@
    "state": "ok",
    "jobs": 5,
    "error": null,
-   "fetched": 86,
+   "fetched": 88,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
