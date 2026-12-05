@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:58:25Z",
+ "generated_at": "2026-12-05T07:59:36Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 315,
+   "jobs": 318,
    "error": null,
    "fetched": 582,
    "matched": 485,
    "restricted_removed": 115,
    "unscreened": 0,
-   "listed": 315
+   "listed": 318
   },
   {
    "name": "Walmart",
@@ -194,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -272,9 +272,14 @@
    "careers_url": "https://www.capitalonecareers.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs"
+   "state": "ok",
+   "jobs": 79,
+   "error": null,
+   "fetched": 300,
+   "matched": 150,
+   "restricted_removed": 0,
+   "unscreened": 70,
+   "listed": 79
   },
   {
    "name": "IBM",
@@ -294,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -382,9 +387,14 @@
    "careers_url": "https://careers.salesforce.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs"
+   "state": "ok",
+   "jobs": 81,
+   "error": null,
+   "fetched": 323,
+   "matched": 106,
+   "restricted_removed": 2,
+   "unscreened": 26,
+   "listed": 81
   },
   {
    "name": "Visa",
@@ -479,7 +489,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs"
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   {
    "name": "Cognizant",
@@ -518,13 +528,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 13,
+   "jobs": 14,
    "error": null,
-   "fetched": 32,
-   "matched": 17,
+   "fetched": 35,
+   "matched": 19,
    "restricted_removed": 0,
-   "unscreened": 11,
-   "listed": 13
+   "unscreened": 0,
+   "listed": 14
   },
   {
    "name": "DoorDash",
@@ -533,13 +543,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 56,
+   "jobs": 57,
    "error": null,
-   "fetched": 399,
-   "matched": 56,
+   "fetched": 401,
+   "matched": 57,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 56
+   "listed": 57
   },
   {
    "name": "ServiceNow",
@@ -603,13 +613,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 18,
+   "jobs": 17,
    "error": null,
-   "fetched": 307,
-   "matched": 20,
+   "fetched": 304,
+   "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 18
+   "listed": 17
   },
   {
    "name": "Palo Alto Networks",
@@ -1138,13 +1148,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 248,
+   "jobs": 249,
    "error": null,
-   "fetched": 883,
-   "matched": 273,
+   "fetched": 884,
+   "matched": 274,
    "restricted_removed": 4,
    "unscreened": 0,
-   "listed": 248
+   "listed": 249
   },
   {
    "name": "Databricks",
@@ -1155,7 +1165,7 @@
    "state": "ok",
    "jobs": 130,
    "error": null,
-   "fetched": 848,
+   "fetched": 847,
    "matched": 212,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1183,13 +1193,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 161,
+   "jobs": 162,
    "error": null,
-   "fetched": 657,
-   "matched": 175,
+   "fetched": 668,
+   "matched": 176,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 161
+   "listed": 162
   },
   {
    "name": "Crusoe",
@@ -1200,7 +1210,7 @@
    "state": "ok",
    "jobs": 37,
    "error": null,
-   "fetched": 294,
+   "fetched": 296,
    "matched": 37,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1215,7 +1225,7 @@
    "state": "ok",
    "jobs": 30,
    "error": null,
-   "fetched": 161,
+   "fetched": 160,
    "matched": 46,
    "restricted_removed": 11,
    "unscreened": 0,
@@ -1230,7 +1240,7 @@
    "state": "ok",
    "jobs": 24,
    "error": null,
-   "fetched": 176,
+   "fetched": 177,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1245,7 +1255,7 @@
    "state": "ok",
    "jobs": 36,
    "error": null,
-   "fetched": 178,
+   "fetched": 185,
    "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1285,8 +1295,8 @@
    "state": "ok",
    "jobs": 38,
    "error": null,
-   "fetched": 114,
-   "matched": 41,
+   "fetched": 113,
+   "matched": 40,
    "restricted_removed": 2,
    "unscreened": 0,
    "listed": 38
@@ -1340,7 +1350,7 @@
    "state": "ok",
    "jobs": 22,
    "error": null,
-   "fetched": 82,
+   "fetched": 81,
    "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1385,7 +1395,7 @@
    "state": "ok",
    "jobs": 34,
    "error": null,
-   "fetched": 109,
+   "fetched": 113,
    "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1485,7 +1495,7 @@
    "state": "ok",
    "jobs": 5,
    "error": null,
-   "fetched": 88,
+   "fetched": 90,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
