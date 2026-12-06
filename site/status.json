@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:46:42Z",
+ "generated_at": "2026-12-06T20:41:14Z",
  "companies": [
   {
    "name": "Amazon",
@@ -10,9 +10,9 @@
    "state": "ok",
    "jobs": 317,
    "error": null,
-   "fetched": 582,
-   "matched": 485,
-   "restricted_removed": 115,
+   "fetched": 581,
+   "matched": 484,
+   "restricted_removed": 113,
    "unscreened": 0,
    "listed": 317
   },
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -194,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -252,9 +252,14 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
+   "state": "ok",
    "jobs": 17,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
+   "error": null,
+   "fetched": 33,
+   "matched": 17,
+   "restricted_removed": 0,
+   "unscreened": 5,
+   "listed": 17
   },
   {
    "name": "American Express",
@@ -273,13 +278,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 81,
+   "jobs": 82,
    "error": null,
    "fetched": 300,
    "matched": 151,
    "restricted_removed": 0,
    "unscreened": 71,
-   "listed": 81
+   "listed": 82
   },
   {
    "name": "IBM",
@@ -388,13 +393,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 81,
+   "jobs": 82,
    "error": null,
-   "fetched": 324,
-   "matched": 105,
+   "fetched": 325,
+   "matched": 106,
    "restricted_removed": 2,
-   "unscreened": 25,
-   "listed": 81
+   "unscreened": 26,
+   "listed": 82
   },
   {
    "name": "Visa",
@@ -487,14 +492,9 @@
    "careers_url": "https://www.careers.fiserv.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 39,
-   "error": null,
-   "fetched": 95,
-   "matched": 44,
-   "restricted_removed": 0,
-   "unscreened": 25,
-   "listed": 39
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs"
   },
   {
    "name": "Cognizant",
@@ -550,7 +550,7 @@
    "state": "ok",
    "jobs": 57,
    "error": null,
-   "fetched": 401,
+   "fetched": 402,
    "matched": 57,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -648,13 +648,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 65,
+   "jobs": 66,
    "error": null,
-   "fetched": 218,
-   "matched": 100,
+   "fetched": 219,
+   "matched": 101,
    "restricted_removed": 1,
-   "unscreened": 20,
-   "listed": 65
+   "unscreened": 21,
+   "listed": 66
   },
   {
    "name": "TEKsystems",
@@ -1170,7 +1170,7 @@
    "state": "ok",
    "jobs": 130,
    "error": null,
-   "fetched": 846,
+   "fetched": 845,
    "matched": 212,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1186,7 +1186,7 @@
    "jobs": 88,
    "error": null,
    "fetched": 750,
-   "matched": 107,
+   "matched": 108,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 88
@@ -1200,7 +1200,7 @@
    "state": "ok",
    "jobs": 162,
    "error": null,
-   "fetched": 667,
+   "fetched": 666,
    "matched": 176,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1215,7 +1215,7 @@
    "state": "ok",
    "jobs": 37,
    "error": null,
-   "fetched": 296,
+   "fetched": 295,
    "matched": 37,
    "restricted_removed": 0,
    "unscreened": 0,
