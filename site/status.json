@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:41:14Z",
+ "generated_at": "2026-12-07T08:31:18Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 317,
+   "jobs": 315,
    "error": null,
    "fetched": 581,
-   "matched": 484,
-   "restricted_removed": 113,
+   "matched": 482,
+   "restricted_removed": 111,
    "unscreened": 0,
-   "listed": 317
+   "listed": 315
   },
   {
    "name": "Walmart",
@@ -252,14 +252,9 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 17,
-   "error": null,
-   "fetched": 33,
-   "matched": 17,
-   "restricted_removed": 0,
-   "unscreened": 5,
-   "listed": 17
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
   },
   {
    "name": "American Express",
@@ -374,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -395,7 +390,7 @@
    "state": "ok",
    "jobs": 82,
    "error": null,
-   "fetched": 325,
+   "fetched": 326,
    "matched": 106,
    "restricted_removed": 2,
    "unscreened": 26,
@@ -535,8 +530,8 @@
    "state": "ok",
    "jobs": 14,
    "error": null,
-   "fetched": 35,
-   "matched": 19,
+   "fetched": 33,
+   "matched": 18,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 14
@@ -618,13 +613,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 17,
+   "jobs": 18,
    "error": null,
-   "fetched": 304,
-   "matched": 19,
+   "fetched": 303,
+   "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 17
+   "listed": 18
   },
   {
    "name": "Palo Alto Networks",
@@ -648,13 +643,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 66,
+   "jobs": 65,
    "error": null,
    "fetched": 219,
-   "matched": 101,
+   "matched": 100,
    "restricted_removed": 1,
-   "unscreened": 21,
-   "listed": 66
+   "unscreened": 20,
+   "listed": 65
   },
   {
    "name": "TEKsystems",
@@ -1155,7 +1150,7 @@
    "state": "ok",
    "jobs": 249,
    "error": null,
-   "fetched": 884,
+   "fetched": 886,
    "matched": 274,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1170,7 +1165,7 @@
    "state": "ok",
    "jobs": 130,
    "error": null,
-   "fetched": 845,
+   "fetched": 844,
    "matched": 212,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1185,7 +1180,7 @@
    "state": "ok",
    "jobs": 88,
    "error": null,
-   "fetched": 750,
+   "fetched": 753,
    "matched": 108,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1198,13 +1193,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 162,
+   "jobs": 163,
    "error": null,
-   "fetched": 666,
-   "matched": 176,
+   "fetched": 665,
+   "matched": 177,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 162
+   "listed": 163
   },
   {
    "name": "Crusoe",
@@ -1245,7 +1240,7 @@
    "state": "ok",
    "jobs": 24,
    "error": null,
-   "fetched": 177,
+   "fetched": 178,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1285,7 +1280,7 @@
    "state": "ok",
    "jobs": 45,
    "error": null,
-   "fetched": 137,
+   "fetched": 136,
    "matched": 45,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1300,7 +1295,7 @@
    "state": "ok",
    "jobs": 38,
    "error": null,
-   "fetched": 113,
+   "fetched": 112,
    "matched": 40,
    "restricted_removed": 2,
    "unscreened": 0,
@@ -1315,7 +1310,7 @@
    "state": "ok",
    "jobs": 20,
    "error": null,
-   "fetched": 95,
+   "fetched": 93,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1340,7 +1335,7 @@
    "state": "ok",
    "jobs": 61,
    "error": null,
-   "fetched": 143,
+   "fetched": 142,
    "matched": 63,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1368,13 +1363,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 13,
+   "jobs": 12,
    "error": null,
-   "fetched": 38,
-   "matched": 13,
+   "fetched": 36,
+   "matched": 12,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 13
+   "listed": 12
   },
   {
    "name": "Supabase",
@@ -1400,7 +1395,7 @@
    "state": "ok",
    "jobs": 34,
    "error": null,
-   "fetched": 113,
+   "fetched": 114,
    "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1413,13 +1408,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 27,
+   "jobs": 26,
    "error": null,
-   "fetched": 103,
-   "matched": 32,
+   "fetched": 102,
+   "matched": 31,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 27
+   "listed": 26
   },
   {
    "name": "Speechify",
