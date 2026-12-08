@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:16:04Z",
+ "generated_at": "2026-12-08T18:44:39Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 314,
+   "jobs": 311,
    "error": null,
    "fetched": 584,
    "matched": 481,
-   "restricted_removed": 109,
+   "restricted_removed": 112,
    "unscreened": 0,
-   "listed": 314
+   "listed": 311
   },
   {
    "name": "Walmart",
@@ -132,14 +132,9 @@
    "careers_url": "https://careers.bankofamerica.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 31,
-   "error": null,
-   "fetched": 75,
-   "matched": 33,
-   "restricted_removed": 0,
-   "unscreened": 18,
-   "listed": 31
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs"
   },
   {
    "name": "Ford",
@@ -257,9 +252,14 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 17,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
+   "state": "ok",
+   "jobs": 16,
+   "error": null,
+   "fetched": 35,
+   "matched": 17,
+   "restricted_removed": 0,
+   "unscreened": 12,
+   "listed": 16
   },
   {
    "name": "American Express",
@@ -280,10 +280,10 @@
    "state": "ok",
    "jobs": 83,
    "error": null,
-   "fetched": 299,
-   "matched": 149,
+   "fetched": 296,
+   "matched": 152,
    "restricted_removed": 0,
-   "unscreened": 69,
+   "unscreened": 72,
    "listed": 83
   },
   {
@@ -304,7 +304,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -374,7 +374,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -393,13 +393,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 85,
+   "jobs": 84,
    "error": null,
-   "fetched": 327,
-   "matched": 111,
+   "fetched": 324,
+   "matched": 113,
    "restricted_removed": 3,
-   "unscreened": 31,
-   "listed": 85
+   "unscreened": 33,
+   "listed": 84
   },
   {
    "name": "Visa",
@@ -533,13 +533,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 17,
+   "jobs": 18,
    "error": null,
-   "fetched": 36,
-   "matched": 21,
+   "fetched": 37,
+   "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 17
+   "listed": 18
   },
   {
    "name": "DoorDash",
@@ -548,13 +548,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 58,
+   "jobs": 59,
    "error": null,
    "fetched": 402,
-   "matched": 58,
+   "matched": 59,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 58
+   "listed": 59
   },
   {
    "name": "ServiceNow",
@@ -620,8 +620,8 @@
    "state": "ok",
    "jobs": 18,
    "error": null,
-   "fetched": 304,
-   "matched": 20,
+   "fetched": 303,
+   "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 18
@@ -650,10 +650,10 @@
    "state": "ok",
    "jobs": 65,
    "error": null,
-   "fetched": 222,
-   "matched": 100,
+   "fetched": 228,
+   "matched": 101,
    "restricted_removed": 1,
-   "unscreened": 20,
+   "unscreened": 21,
    "listed": 65
   },
   {
@@ -1153,13 +1153,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 248,
+   "jobs": 247,
    "error": null,
-   "fetched": 886,
-   "matched": 273,
+   "fetched": 883,
+   "matched": 269,
    "restricted_removed": 4,
    "unscreened": 0,
-   "listed": 248
+   "listed": 247
   },
   {
    "name": "Databricks",
@@ -1168,13 +1168,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 128,
+   "jobs": 126,
    "error": null,
-   "fetched": 838,
-   "matched": 209,
+   "fetched": 824,
+   "matched": 207,
    "restricted_removed": 10,
    "unscreened": 0,
-   "listed": 128
+   "listed": 126
   },
   {
    "name": "Stripe",
@@ -1185,8 +1185,8 @@
    "state": "ok",
    "jobs": 88,
    "error": null,
-   "fetched": 742,
-   "matched": 108,
+   "fetched": 737,
+   "matched": 106,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 88
@@ -1198,13 +1198,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 161,
+   "jobs": 160,
    "error": null,
-   "fetched": 682,
-   "matched": 175,
+   "fetched": 674,
+   "matched": 174,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 161
+   "listed": 160
   },
   {
    "name": "Crusoe",
@@ -1213,13 +1213,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 30,
+   "jobs": 28,
    "error": null,
-   "fetched": 283,
-   "matched": 30,
+   "fetched": 279,
+   "matched": 28,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 30
+   "listed": 28
   },
   {
    "name": "Scale AI",
@@ -1230,7 +1230,7 @@
    "state": "ok",
    "jobs": 30,
    "error": null,
-   "fetched": 159,
+   "fetched": 160,
    "matched": 46,
    "restricted_removed": 11,
    "unscreened": 0,
@@ -1245,7 +1245,7 @@
    "state": "ok",
    "jobs": 25,
    "error": null,
-   "fetched": 173,
+   "fetched": 174,
    "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1260,7 +1260,7 @@
    "state": "ok",
    "jobs": 36,
    "error": null,
-   "fetched": 185,
+   "fetched": 184,
    "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1283,13 +1283,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 47,
+   "jobs": 37,
    "error": null,
-   "fetched": 134,
-   "matched": 47,
+   "fetched": 119,
+   "matched": 37,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 47
+   "listed": 37
   },
   {
    "name": "Cohere",
@@ -1298,13 +1298,13 @@
    "feed": "ashby",
    "verified": true,
    "state": "ok",
-   "jobs": 38,
+   "jobs": 37,
    "error": null,
-   "fetched": 111,
-   "matched": 40,
+   "fetched": 110,
+   "matched": 39,
    "restricted_removed": 2,
    "unscreened": 0,
-   "listed": 38
+   "listed": 37
   },
   {
    "name": "ElevenLabs",
@@ -1313,13 +1313,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 20,
+   "jobs": 19,
    "error": null,
    "fetched": 91,
-   "matched": 20,
+   "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 20
+   "listed": 19
   },
   {
    "name": "Plaid",
@@ -1353,13 +1353,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 22,
+   "jobs": 21,
    "error": null,
    "fetched": 84,
-   "matched": 22,
+   "matched": 21,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 22
+   "listed": 21
   },
   {
    "name": "Replit",
@@ -1398,13 +1398,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 34,
+   "jobs": 35,
    "error": null,
    "fetched": 114,
-   "matched": 36,
+   "matched": 37,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 34
+   "listed": 35
   },
   {
    "name": "Mercor",
@@ -1413,13 +1413,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 26,
+   "jobs": 25,
    "error": null,
-   "fetched": 101,
-   "matched": 31,
+   "fetched": 99,
+   "matched": 29,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 26
+   "listed": 25
   },
   {
    "name": "Speechify",
@@ -1460,7 +1460,7 @@
    "state": "ok",
    "jobs": 10,
    "error": null,
-   "fetched": 65,
+   "fetched": 64,
    "matched": 10,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1483,13 +1483,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 20,
+   "jobs": 19,
    "error": null,
    "fetched": 87,
-   "matched": 24,
+   "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 20
+   "listed": 19
   },
   {
    "name": "Tailscale",
@@ -1500,7 +1500,7 @@
    "state": "ok",
    "jobs": 5,
    "error": null,
-   "fetched": 91,
+   "fetched": 89,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1515,7 +1515,7 @@
    "state": "ok",
    "jobs": 23,
    "error": null,
-   "fetched": 50,
+   "fetched": 51,
    "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
