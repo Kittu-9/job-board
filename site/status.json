@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T03:18:51Z",
+ "generated_at": "2026-12-10T23:02:36Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 305,
+   "jobs": 315,
    "error": null,
-   "fetched": 583,
-   "matched": 476,
-   "restricted_removed": 110,
+   "fetched": 584,
+   "matched": 475,
+   "restricted_removed": 102,
    "unscreened": 0,
-   "listed": 305
+   "listed": 315
   },
   {
    "name": "Walmart",
@@ -252,9 +252,14 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
+   "state": "ok",
    "jobs": 16,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
+   "error": null,
+   "fetched": 40,
+   "matched": 16,
+   "restricted_removed": 0,
+   "unscreened": 8,
+   "listed": 16
   },
   {
    "name": "American Express",
@@ -273,13 +278,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 80,
+   "jobs": 83,
    "error": null,
-   "fetched": 287,
-   "matched": 155,
+   "fetched": 288,
+   "matched": 160,
    "restricted_removed": 0,
-   "unscreened": 75,
-   "listed": 80
+   "unscreened": 80,
+   "listed": 83
   },
   {
    "name": "IBM",
@@ -388,13 +393,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 82,
+   "jobs": 84,
    "error": null,
-   "fetched": 325,
-   "matched": 112,
-   "restricted_removed": 3,
-   "unscreened": 32,
-   "listed": 82
+   "fetched": 332,
+   "matched": 116,
+   "restricted_removed": 6,
+   "unscreened": 36,
+   "listed": 84
   },
   {
    "name": "Visa",
@@ -528,13 +533,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 19,
+   "jobs": 18,
    "error": null,
-   "fetched": 36,
+   "fetched": 37,
    "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 19
+   "listed": 18
   },
   {
    "name": "DoorDash",
@@ -545,7 +550,7 @@
    "state": "ok",
    "jobs": 59,
    "error": null,
-   "fetched": 400,
+   "fetched": 405,
    "matched": 59,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -615,7 +620,7 @@
    "state": "ok",
    "jobs": 19,
    "error": null,
-   "fetched": 303,
+   "fetched": 306,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1150,7 +1155,7 @@
    "state": "ok",
    "jobs": 242,
    "error": null,
-   "fetched": 877,
+   "fetched": 896,
    "matched": 264,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1163,13 +1168,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 121,
+   "jobs": 119,
    "error": null,
-   "fetched": 818,
-   "matched": 196,
+   "fetched": 820,
+   "matched": 193,
    "restricted_removed": 9,
    "unscreened": 0,
-   "listed": 121
+   "listed": 119
   },
   {
    "name": "Stripe",
@@ -1178,13 +1183,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 90,
+   "jobs": 87,
    "error": null,
-   "fetched": 736,
-   "matched": 108,
+   "fetched": 727,
+   "matched": 105,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 90
+   "listed": 87
   },
   {
    "name": "Anthropic",
@@ -1193,13 +1198,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 158,
+   "jobs": 159,
    "error": null,
-   "fetched": 683,
-   "matched": 172,
+   "fetched": 704,
+   "matched": 173,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 158
+   "listed": 159
   },
   {
    "name": "Crusoe",
@@ -1208,13 +1213,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 28,
+   "jobs": 27,
    "error": null,
-   "fetched": 278,
-   "matched": 28,
+   "fetched": 274,
+   "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 28
+   "listed": 27
   },
   {
    "name": "Scale AI",
@@ -1253,13 +1258,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 37,
+   "jobs": 36,
    "error": null,
-   "fetched": 188,
-   "matched": 37,
+   "fetched": 185,
+   "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 37
+   "listed": 36
   },
   {
    "name": "Rippling",
@@ -1280,7 +1285,7 @@
    "state": "ok",
    "jobs": 42,
    "error": null,
-   "fetched": 127,
+   "fetched": 126,
    "matched": 42,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1308,13 +1313,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 19,
+   "jobs": 20,
    "error": null,
-   "fetched": 87,
-   "matched": 19,
+   "fetched": 90,
+   "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 19
+   "listed": 20
   },
   {
    "name": "Plaid",
@@ -1335,7 +1340,7 @@
    "state": "ok",
    "jobs": 62,
    "error": null,
-   "fetched": 146,
+   "fetched": 145,
    "matched": 64,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1378,13 +1383,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 21,
+   "jobs": 22,
    "error": null,
    "fetched": 80,
-   "matched": 21,
+   "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 21
+   "listed": 22
   },
   {
    "name": "Baseten",
@@ -1393,13 +1398,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 36,
+   "jobs": 35,
    "error": null,
-   "fetched": 115,
-   "matched": 38,
+   "fetched": 111,
+   "matched": 37,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 36
+   "listed": 35
   },
   {
    "name": "Mercor",
@@ -1410,7 +1415,7 @@
    "state": "ok",
    "jobs": 25,
    "error": null,
-   "fetched": 99,
+   "fetched": 101,
    "matched": 28,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1440,7 +1445,7 @@
    "state": "ok",
    "jobs": 0,
    "error": null,
-   "fetched": 12,
+   "fetched": 11,
    "matched": 0,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1478,13 +1483,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 17,
+   "jobs": 16,
    "error": null,
-   "fetched": 85,
-   "matched": 21,
+   "fetched": 83,
+   "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 17
+   "listed": 16
   },
   {
    "name": "Tailscale",
@@ -1495,7 +1500,7 @@
    "state": "ok",
    "jobs": 5,
    "error": null,
-   "fetched": 87,
+   "fetched": 88,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1510,7 +1515,7 @@
    "state": "ok",
    "jobs": 23,
    "error": null,
-   "fetched": 50,
+   "fetched": 49,
    "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
