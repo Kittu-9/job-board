@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:02:36Z",
+ "generated_at": "2026-12-11T15:21:33Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 315,
+   "jobs": 316,
    "error": null,
    "fetched": 584,
    "matched": 475,
-   "restricted_removed": 102,
+   "restricted_removed": 101,
    "unscreened": 0,
-   "listed": 315
+   "listed": 316
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -252,14 +252,9 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 16,
-   "error": null,
-   "fetched": 40,
-   "matched": 16,
-   "restricted_removed": 0,
-   "unscreened": 8,
-   "listed": 16
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
   },
   {
    "name": "American Express",
@@ -278,13 +273,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 83,
+   "jobs": 85,
    "error": null,
    "fetched": 288,
-   "matched": 160,
+   "matched": 163,
    "restricted_removed": 0,
-   "unscreened": 80,
-   "listed": 83
+   "unscreened": 83,
+   "listed": 85
   },
   {
    "name": "IBM",
@@ -393,13 +388,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 84,
+   "jobs": 83,
    "error": null,
-   "fetched": 332,
-   "matched": 116,
+   "fetched": 330,
+   "matched": 112,
    "restricted_removed": 6,
-   "unscreened": 36,
-   "listed": 84
+   "unscreened": 32,
+   "listed": 83
   },
   {
    "name": "Visa",
@@ -535,8 +530,8 @@
    "state": "ok",
    "jobs": 18,
    "error": null,
-   "fetched": 37,
-   "matched": 22,
+   "fetched": 34,
+   "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 18
@@ -548,13 +543,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 59,
+   "jobs": 60,
    "error": null,
-   "fetched": 405,
-   "matched": 59,
+   "fetched": 410,
+   "matched": 60,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 59
+   "listed": 60
   },
   {
    "name": "ServiceNow",
@@ -597,9 +592,14 @@
    "careers_url": "https://careers.fisglobal.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 50,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
+   "state": "ok",
+   "jobs": 47,
+   "error": null,
+   "fetched": 113,
+   "matched": 58,
+   "restricted_removed": 0,
+   "unscreened": 50,
+   "listed": 47
   },
   {
    "name": "Workday",
@@ -648,13 +648,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 62,
+   "jobs": 61,
    "error": null,
    "fetched": 223,
-   "matched": 97,
+   "matched": 96,
    "restricted_removed": 1,
-   "unscreened": 17,
-   "listed": 62
+   "unscreened": 16,
+   "listed": 61
   },
   {
    "name": "TEKsystems",
@@ -1155,7 +1155,7 @@
    "state": "ok",
    "jobs": 242,
    "error": null,
-   "fetched": 896,
+   "fetched": 904,
    "matched": 264,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1168,13 +1168,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 119,
+   "jobs": 113,
    "error": null,
-   "fetched": 820,
-   "matched": 193,
+   "fetched": 808,
+   "matched": 181,
    "restricted_removed": 9,
    "unscreened": 0,
-   "listed": 119
+   "listed": 113
   },
   {
    "name": "Stripe",
@@ -1185,7 +1185,7 @@
    "state": "ok",
    "jobs": 87,
    "error": null,
-   "fetched": 727,
+   "fetched": 728,
    "matched": 105,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1198,13 +1198,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 159,
+   "jobs": 156,
    "error": null,
-   "fetched": 704,
-   "matched": 173,
+   "fetched": 707,
+   "matched": 170,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 159
+   "listed": 156
   },
   {
    "name": "Crusoe",
@@ -1215,7 +1215,7 @@
    "state": "ok",
    "jobs": 27,
    "error": null,
-   "fetched": 274,
+   "fetched": 273,
    "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1228,13 +1228,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 30,
+   "jobs": 31,
    "error": null,
-   "fetched": 161,
-   "matched": 46,
+   "fetched": 162,
+   "matched": 47,
    "restricted_removed": 11,
    "unscreened": 0,
-   "listed": 30
+   "listed": 31
   },
   {
    "name": "Notion",
@@ -1245,7 +1245,7 @@
    "state": "ok",
    "jobs": 26,
    "error": null,
-   "fetched": 171,
+   "fetched": 172,
    "matched": 28,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1285,7 +1285,7 @@
    "state": "ok",
    "jobs": 42,
    "error": null,
-   "fetched": 126,
+   "fetched": 125,
    "matched": 42,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1298,13 +1298,13 @@
    "feed": "ashby",
    "verified": true,
    "state": "ok",
-   "jobs": 37,
+   "jobs": 36,
    "error": null,
-   "fetched": 110,
+   "fetched": 112,
    "matched": 39,
    "restricted_removed": 2,
    "unscreened": 0,
-   "listed": 37
+   "listed": 36
   },
   {
    "name": "ElevenLabs",
@@ -1315,7 +1315,7 @@
    "state": "ok",
    "jobs": 20,
    "error": null,
-   "fetched": 90,
+   "fetched": 83,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1340,7 +1340,7 @@
    "state": "ok",
    "jobs": 62,
    "error": null,
-   "fetched": 145,
+   "fetched": 146,
    "matched": 64,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1355,7 +1355,7 @@
    "state": "ok",
    "jobs": 20,
    "error": null,
-   "fetched": 79,
+   "fetched": 78,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1370,7 +1370,7 @@
    "state": "ok",
    "jobs": 12,
    "error": null,
-   "fetched": 38,
+   "fetched": 36,
    "matched": 12,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1415,7 +1415,7 @@
    "state": "ok",
    "jobs": 25,
    "error": null,
-   "fetched": 101,
+   "fetched": 100,
    "matched": 28,
    "restricted_removed": 0,
    "unscreened": 0,
