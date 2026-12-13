@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:44:22Z",
+ "generated_at": "2026-12-13T04:39:19Z",
  "companies": [
   {
    "name": "Amazon",
@@ -273,13 +273,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 92,
+   "jobs": 91,
    "error": null,
    "fetched": 290,
    "matched": 165,
    "restricted_removed": 0,
    "unscreened": 85,
-   "listed": 92
+   "listed": 91
   },
   {
    "name": "IBM",
@@ -299,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -339,7 +339,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs"
   },
   {
    "name": "Uber",
@@ -379,7 +379,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://usbank.wd1.myworkdayjobs.com/wday/cxs/usbank/US_Bank_Careers/jobs"
   },
   {
    "name": "Salesforce",
@@ -390,10 +390,10 @@
    "state": "ok",
    "jobs": 82,
    "error": null,
-   "fetched": 331,
-   "matched": 112,
+   "fetched": 330,
+   "matched": 111,
    "restricted_removed": 7,
-   "unscreened": 32,
+   "unscreened": 31,
    "listed": 82
   },
   {
@@ -419,7 +419,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs"
   },
   {
    "name": "AMD",
@@ -459,7 +459,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs"
   },
   {
    "name": "Charles Schwab",
@@ -530,7 +530,7 @@
    "state": "ok",
    "jobs": 19,
    "error": null,
-   "fetched": 37,
+   "fetched": 39,
    "matched": 21,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -574,7 +574,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://dxctechnology.wd1.myworkdayjobs.com/wday/cxs/dxctechnology/DXCJobs/jobs"
   },
   {
    "name": "eBay",
@@ -592,14 +592,9 @@
    "careers_url": "https://careers.fisglobal.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 48,
-   "error": null,
-   "fetched": 114,
-   "matched": 59,
-   "restricted_removed": 0,
-   "unscreened": 19,
-   "listed": 48
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
   },
   {
    "name": "Workday",
@@ -1155,7 +1150,7 @@
    "state": "ok",
    "jobs": 244,
    "error": null,
-   "fetched": 905,
+   "fetched": 904,
    "matched": 266,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1185,7 +1180,7 @@
    "state": "ok",
    "jobs": 89,
    "error": null,
-   "fetched": 734,
+   "fetched": 732,
    "matched": 107,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1283,13 +1278,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 42,
+   "jobs": 38,
    "error": null,
-   "fetched": 123,
-   "matched": 42,
+   "fetched": 118,
+   "matched": 38,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 42
+   "listed": 38
   },
   {
    "name": "Cohere",
@@ -1300,7 +1295,7 @@
    "state": "ok",
    "jobs": 36,
    "error": null,
-   "fetched": 114,
+   "fetched": 117,
    "matched": 39,
    "restricted_removed": 2,
    "unscreened": 0,
