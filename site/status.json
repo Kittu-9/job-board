@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:39:19Z",
+ "generated_at": "2026-12-13T21:54:31Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 313,
+   "jobs": 312,
    "error": null,
-   "fetched": 581,
-   "matched": 470,
+   "fetched": 580,
+   "matched": 471,
    "restricted_removed": 102,
    "unscreened": 0,
-   "listed": 313
+   "listed": 312
   },
   {
    "name": "Walmart",
@@ -194,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -388,13 +388,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 82,
+   "jobs": 81,
    "error": null,
    "fetched": 330,
-   "matched": 111,
+   "matched": 110,
    "restricted_removed": 7,
-   "unscreened": 31,
-   "listed": 82
+   "unscreened": 30,
+   "listed": 81
   },
   {
    "name": "Visa",
@@ -545,7 +545,7 @@
    "state": "ok",
    "jobs": 59,
    "error": null,
-   "fetched": 401,
+   "fetched": 400,
    "matched": 59,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1180,7 +1180,7 @@
    "state": "ok",
    "jobs": 89,
    "error": null,
-   "fetched": 732,
+   "fetched": 730,
    "matched": 107,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1278,13 +1278,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 38,
+   "jobs": 36,
    "error": null,
-   "fetched": 118,
-   "matched": 38,
+   "fetched": 116,
+   "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 38
+   "listed": 36
   },
   {
    "name": "Cohere",
@@ -1310,7 +1310,7 @@
    "state": "ok",
    "jobs": 20,
    "error": null,
-   "fetched": 84,
+   "fetched": 83,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1333,13 +1333,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 62,
+   "jobs": 63,
    "error": null,
-   "fetched": 146,
-   "matched": 64,
+   "fetched": 147,
+   "matched": 65,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 62
+   "listed": 63
   },
   {
    "name": "Vercel",
