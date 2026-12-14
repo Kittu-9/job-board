@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:54:31Z",
+ "generated_at": "2026-12-14T14:27:14Z",
  "companies": [
   {
    "name": "Amazon",
@@ -273,13 +273,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 91,
+   "jobs": 92,
    "error": null,
-   "fetched": 290,
-   "matched": 165,
+   "fetched": 288,
+   "matched": 163,
    "restricted_removed": 0,
-   "unscreened": 85,
-   "listed": 91
+   "unscreened": 83,
+   "listed": 92
   },
   {
    "name": "IBM",
@@ -388,13 +388,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 81,
+   "jobs": 83,
    "error": null,
    "fetched": 330,
-   "matched": 110,
+   "matched": 113,
    "restricted_removed": 7,
-   "unscreened": 30,
-   "listed": 81
+   "unscreened": 33,
+   "listed": 83
   },
   {
    "name": "Visa",
@@ -528,13 +528,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 19,
+   "jobs": 18,
    "error": null,
-   "fetched": 39,
-   "matched": 21,
+   "fetched": 37,
+   "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 19
+   "listed": 18
   },
   {
    "name": "DoorDash",
@@ -545,7 +545,7 @@
    "state": "ok",
    "jobs": 59,
    "error": null,
-   "fetched": 400,
+   "fetched": 403,
    "matched": 59,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -615,7 +615,7 @@
    "state": "ok",
    "jobs": 19,
    "error": null,
-   "fetched": 306,
+   "fetched": 308,
    "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -643,13 +643,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 61,
+   "jobs": 60,
    "error": null,
-   "fetched": 223,
-   "matched": 96,
+   "fetched": 224,
+   "matched": 97,
    "restricted_removed": 1,
-   "unscreened": 16,
-   "listed": 61
+   "unscreened": 17,
+   "listed": 60
   },
   {
    "name": "TEKsystems",
@@ -1148,13 +1148,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 244,
+   "jobs": 243,
    "error": null,
-   "fetched": 904,
-   "matched": 266,
+   "fetched": 905,
+   "matched": 265,
    "restricted_removed": 4,
    "unscreened": 0,
-   "listed": 244
+   "listed": 243
   },
   {
    "name": "Databricks",
@@ -1163,13 +1163,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 113,
+   "jobs": 114,
    "error": null,
-   "fetched": 802,
+   "fetched": 797,
    "matched": 174,
    "restricted_removed": 9,
    "unscreened": 0,
-   "listed": 113
+   "listed": 114
   },
   {
    "name": "Stripe",
@@ -1180,7 +1180,7 @@
    "state": "ok",
    "jobs": 89,
    "error": null,
-   "fetched": 730,
+   "fetched": 732,
    "matched": 107,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1195,7 +1195,7 @@
    "state": "ok",
    "jobs": 155,
    "error": null,
-   "fetched": 718,
+   "fetched": 723,
    "matched": 169,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1223,13 +1223,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 31,
+   "jobs": 32,
    "error": null,
-   "fetched": 162,
-   "matched": 47,
+   "fetched": 164,
+   "matched": 48,
    "restricted_removed": 11,
    "unscreened": 0,
-   "listed": 31
+   "listed": 32
   },
   {
    "name": "Notion",
@@ -1240,7 +1240,7 @@
    "state": "ok",
    "jobs": 26,
    "error": null,
-   "fetched": 172,
+   "fetched": 171,
    "matched": 28,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1255,7 +1255,7 @@
    "state": "ok",
    "jobs": 35,
    "error": null,
-   "fetched": 185,
+   "fetched": 186,
    "matched": 35,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1280,7 +1280,7 @@
    "state": "ok",
    "jobs": 36,
    "error": null,
-   "fetched": 116,
+   "fetched": 117,
    "matched": 36,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1308,13 +1308,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 20,
+   "jobs": 19,
    "error": null,
-   "fetched": 83,
-   "matched": 20,
+   "fetched": 82,
+   "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 20
+   "listed": 19
   },
   {
    "name": "Plaid",
@@ -1380,7 +1380,7 @@
    "state": "ok",
    "jobs": 22,
    "error": null,
-   "fetched": 80,
+   "fetched": 81,
    "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
