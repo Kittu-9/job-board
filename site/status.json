@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T08:41:15Z",
+ "generated_at": "2026-12-16T21:12:52Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 325,
+   "jobs": 320,
    "error": null,
-   "fetched": 580,
-   "matched": 470,
-   "restricted_removed": 92,
+   "fetched": 581,
+   "matched": 467,
+   "restricted_removed": 96,
    "unscreened": 0,
-   "listed": 325
+   "listed": 320
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -212,9 +212,14 @@
    "careers_url": "https://www.morganstanley.com/careers",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
+   "state": "ok",
+   "jobs": 42,
+   "error": null,
+   "fetched": 137,
+   "matched": 45,
+   "restricted_removed": 0,
+   "unscreened": 13,
+   "listed": 42
   },
   {
    "name": "Tesla",
@@ -273,13 +278,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 96,
+   "jobs": 94,
    "error": null,
-   "fetched": 298,
-   "matched": 170,
+   "fetched": 306,
+   "matched": 171,
    "restricted_removed": 0,
-   "unscreened": 90,
-   "listed": 96
+   "unscreened": 91,
+   "listed": 94
   },
   {
    "name": "IBM",
@@ -388,13 +393,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 82,
+   "jobs": 75,
    "error": null,
-   "fetched": 315,
-   "matched": 107,
+   "fetched": 311,
+   "matched": 101,
    "restricted_removed": 6,
-   "unscreened": 27,
-   "listed": 82
+   "unscreened": 21,
+   "listed": 75
   },
   {
    "name": "Visa",
@@ -487,9 +492,14 @@
    "careers_url": "https://www.careers.fiserv.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 39,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs"
+   "state": "ok",
+   "jobs": 40,
+   "error": null,
+   "fetched": 120,
+   "matched": 51,
+   "restricted_removed": 0,
+   "unscreened": 23,
+   "listed": 40
   },
   {
    "name": "Cognizant",
@@ -528,13 +538,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 23,
+   "jobs": 24,
    "error": null,
-   "fetched": 40,
-   "matched": 25,
+   "fetched": 45,
+   "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 23
+   "listed": 24
   },
   {
    "name": "DoorDash",
@@ -545,7 +555,7 @@
    "state": "ok",
    "jobs": 54,
    "error": null,
-   "fetched": 396,
+   "fetched": 401,
    "matched": 54,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -592,9 +602,14 @@
    "careers_url": "https://careers.fisglobal.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 48,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
+   "state": "ok",
+   "jobs": 43,
+   "error": null,
+   "fetched": 114,
+   "matched": 55,
+   "restricted_removed": 0,
+   "unscreened": 17,
+   "listed": 43
   },
   {
    "name": "Workday",
@@ -615,7 +630,7 @@
    "state": "ok",
    "jobs": 16,
    "error": null,
-   "fetched": 302,
+   "fetched": 298,
    "matched": 16,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -645,7 +660,7 @@
    "state": "ok",
    "jobs": 60,
    "error": null,
-   "fetched": 221,
+   "fetched": 220,
    "matched": 98,
    "restricted_removed": 1,
    "unscreened": 18,
@@ -1148,13 +1163,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 246,
+   "jobs": 247,
    "error": null,
-   "fetched": 899,
-   "matched": 268,
+   "fetched": 905,
+   "matched": 269,
    "restricted_removed": 4,
    "unscreened": 0,
-   "listed": 246
+   "listed": 247
   },
   {
    "name": "Databricks",
@@ -1165,7 +1180,7 @@
    "state": "ok",
    "jobs": 112,
    "error": null,
-   "fetched": 782,
+   "fetched": 778,
    "matched": 175,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1178,13 +1193,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 86,
+   "jobs": 83,
    "error": null,
-   "fetched": 735,
-   "matched": 104,
+   "fetched": 736,
+   "matched": 101,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 86
+   "listed": 83
   },
   {
    "name": "Anthropic",
@@ -1193,13 +1208,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 155,
+   "jobs": 153,
    "error": null,
-   "fetched": 720,
-   "matched": 168,
+   "fetched": 718,
+   "matched": 166,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 155
+   "listed": 153
   },
   {
    "name": "Crusoe",
@@ -1210,7 +1225,7 @@
    "state": "ok",
    "jobs": 29,
    "error": null,
-   "fetched": 251,
+   "fetched": 248,
    "matched": 29,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1225,7 +1240,7 @@
    "state": "ok",
    "jobs": 33,
    "error": null,
-   "fetched": 165,
+   "fetched": 164,
    "matched": 48,
    "restricted_removed": 11,
    "unscreened": 0,
@@ -1253,13 +1268,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 34,
+   "jobs": 33,
    "error": null,
-   "fetched": 185,
-   "matched": 34,
+   "fetched": 184,
+   "matched": 33,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 34
+   "listed": 33
   },
   {
    "name": "Rippling",
@@ -1278,13 +1293,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 36,
+   "jobs": 26,
    "error": null,
-   "fetched": 120,
-   "matched": 36,
+   "fetched": 111,
+   "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 36
+   "listed": 26
   },
   {
    "name": "Cohere",
@@ -1295,7 +1310,7 @@
    "state": "ok",
    "jobs": 38,
    "error": null,
-   "fetched": 125,
+   "fetched": 127,
    "matched": 41,
    "restricted_removed": 2,
    "unscreened": 0,
@@ -1310,7 +1325,7 @@
    "state": "ok",
    "jobs": 25,
    "error": null,
-   "fetched": 92,
+   "fetched": 90,
    "matched": 25,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1348,13 +1363,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 20,
+   "jobs": 21,
    "error": null,
-   "fetched": 77,
-   "matched": 20,
+   "fetched": 78,
+   "matched": 21,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 20
+   "listed": 21
   },
   {
    "name": "Replit",
@@ -1365,7 +1380,7 @@
    "state": "ok",
    "jobs": 12,
    "error": null,
-   "fetched": 33,
+   "fetched": 34,
    "matched": 12,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1380,7 +1395,7 @@
    "state": "ok",
    "jobs": 23,
    "error": null,
-   "fetched": 82,
+   "fetched": 81,
    "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1408,13 +1423,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 25,
+   "jobs": 26,
    "error": null,
-   "fetched": 93,
-   "matched": 28,
+   "fetched": 94,
+   "matched": 29,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 25
+   "listed": 26
   },
   {
    "name": "Speechify",
@@ -1455,7 +1470,7 @@
    "state": "ok",
    "jobs": 11,
    "error": null,
-   "fetched": 63,
+   "fetched": 64,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1480,7 +1495,7 @@
    "state": "ok",
    "jobs": 14,
    "error": null,
-   "fetched": 79,
+   "fetched": 81,
    "matched": 18,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1495,7 +1510,7 @@
    "state": "ok",
    "jobs": 5,
    "error": null,
-   "fetched": 102,
+   "fetched": 99,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
