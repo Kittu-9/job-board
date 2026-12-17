@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T21:12:52Z",
+ "generated_at": "2026-12-17T06:04:57Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 320,
+   "jobs": 324,
    "error": null,
-   "fetched": 581,
+   "fetched": 580,
    "matched": 467,
-   "restricted_removed": 96,
+   "restricted_removed": 91,
    "unscreened": 0,
-   "listed": 320
+   "listed": 324
   },
   {
    "name": "Walmart",
@@ -72,9 +72,14 @@
    "careers_url": "https://careers.geico.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 3,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://geico.wd1.myworkdayjobs.com/wday/cxs/geico/External/jobs"
+   "state": "ok",
+   "jobs": 8,
+   "error": null,
+   "fetched": 27,
+   "matched": 10,
+   "restricted_removed": 0,
+   "unscreened": 6,
+   "listed": 8
   },
   {
    "name": "Microsoft (incl. LinkedIn)",
@@ -102,9 +107,14 @@
    "careers_url": "https://jobs.thecignagroup.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 16,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
+   "state": "ok",
+   "jobs": 17,
+   "error": null,
+   "fetched": 136,
+   "matched": 33,
+   "restricted_removed": 0,
+   "unscreened": 10,
+   "listed": 17
   },
   {
    "name": "Nvidia",
@@ -212,14 +222,9 @@
    "careers_url": "https://www.morganstanley.com/careers",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 42,
-   "error": null,
-   "fetched": 137,
-   "matched": 45,
-   "restricted_removed": 0,
-   "unscreened": 13,
-   "listed": 42
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
   },
   {
    "name": "Tesla",
@@ -278,13 +283,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 94,
+   "jobs": 96,
    "error": null,
-   "fetched": 306,
-   "matched": 171,
+   "fetched": 307,
+   "matched": 172,
    "restricted_removed": 0,
-   "unscreened": 91,
-   "listed": 94
+   "unscreened": 92,
+   "listed": 96
   },
   {
    "name": "IBM",
@@ -374,7 +379,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -395,10 +400,10 @@
    "state": "ok",
    "jobs": 75,
    "error": null,
-   "fetched": 311,
-   "matched": 101,
+   "fetched": 318,
+   "matched": 108,
    "restricted_removed": 6,
-   "unscreened": 21,
+   "unscreened": 28,
    "listed": 75
   },
   {
@@ -492,14 +497,9 @@
    "careers_url": "https://www.careers.fiserv.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 40,
-   "error": null,
-   "fetched": 120,
-   "matched": 51,
-   "restricted_removed": 0,
-   "unscreened": 23,
-   "listed": 40
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fiserv.wd5.myworkdayjobs.com/wday/cxs/fiserv/EXT/jobs"
   },
   {
    "name": "Cognizant",
@@ -538,13 +538,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 24,
+   "jobs": 25,
    "error": null,
    "fetched": 45,
-   "matched": 27,
+   "matched": 28,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 24
+   "listed": 25
   },
   {
    "name": "DoorDash",
@@ -555,7 +555,7 @@
    "state": "ok",
    "jobs": 54,
    "error": null,
-   "fetched": 401,
+   "fetched": 397,
    "matched": 54,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -602,14 +602,9 @@
    "careers_url": "https://careers.fisglobal.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 43,
-   "error": null,
-   "fetched": 114,
-   "matched": 55,
-   "restricted_removed": 0,
-   "unscreened": 17,
-   "listed": 43
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://fis.wd5.myworkdayjobs.com/wday/cxs/fis/SearchJobs/jobs"
   },
   {
    "name": "Workday",
@@ -1165,7 +1160,7 @@
    "state": "ok",
    "jobs": 247,
    "error": null,
-   "fetched": 905,
+   "fetched": 898,
    "matched": 269,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1180,8 +1175,8 @@
    "state": "ok",
    "jobs": 112,
    "error": null,
-   "fetched": 778,
-   "matched": 175,
+   "fetched": 773,
+   "matched": 177,
    "restricted_removed": 10,
    "unscreened": 0,
    "listed": 112
@@ -1195,7 +1190,7 @@
    "state": "ok",
    "jobs": 83,
    "error": null,
-   "fetched": 736,
+   "fetched": 737,
    "matched": 101,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1210,7 +1205,7 @@
    "state": "ok",
    "jobs": 153,
    "error": null,
-   "fetched": 718,
+   "fetched": 719,
    "matched": 166,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1225,7 +1220,7 @@
    "state": "ok",
    "jobs": 29,
    "error": null,
-   "fetched": 248,
+   "fetched": 247,
    "matched": 29,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1240,7 +1235,7 @@
    "state": "ok",
    "jobs": 33,
    "error": null,
-   "fetched": 164,
+   "fetched": 162,
    "matched": 48,
    "restricted_removed": 11,
    "unscreened": 0,
@@ -1255,7 +1250,7 @@
    "state": "ok",
    "jobs": 25,
    "error": null,
-   "fetched": 169,
+   "fetched": 171,
    "matched": 25,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1270,7 +1265,7 @@
    "state": "ok",
    "jobs": 33,
    "error": null,
-   "fetched": 184,
+   "fetched": 185,
    "matched": 33,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1293,13 +1288,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 26,
+   "jobs": 33,
    "error": null,
-   "fetched": 111,
-   "matched": 26,
+   "fetched": 119,
+   "matched": 33,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 26
+   "listed": 33
   },
   {
    "name": "Cohere",
@@ -1350,7 +1345,7 @@
    "state": "ok",
    "jobs": 63,
    "error": null,
-   "fetched": 145,
+   "fetched": 146,
    "matched": 65,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1470,7 +1465,7 @@
    "state": "ok",
    "jobs": 11,
    "error": null,
-   "fetched": 64,
+   "fetched": 65,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1510,7 +1505,7 @@
    "state": "ok",
    "jobs": 5,
    "error": null,
-   "fetched": 99,
+   "fetched": 103,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
