@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T06:04:57Z",
+ "generated_at": "2026-12-17T13:24:30Z",
  "companies": [
   {
    "name": "Amazon",
@@ -11,8 +11,8 @@
    "jobs": 324,
    "error": null,
    "fetched": 580,
-   "matched": 467,
-   "restricted_removed": 91,
+   "matched": 468,
+   "restricted_removed": 94,
    "unscreened": 0,
    "listed": 324
   },
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -72,14 +72,9 @@
    "careers_url": "https://careers.geico.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 8,
-   "error": null,
-   "fetched": 27,
-   "matched": 10,
-   "restricted_removed": 0,
-   "unscreened": 6,
-   "listed": 8
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://geico.wd1.myworkdayjobs.com/wday/cxs/geico/External/jobs"
   },
   {
    "name": "Microsoft (incl. LinkedIn)",
@@ -107,14 +102,9 @@
    "careers_url": "https://jobs.thecignagroup.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 17,
-   "error": null,
-   "fetched": 136,
-   "matched": 33,
-   "restricted_removed": 0,
-   "unscreened": 10,
-   "listed": 17
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cigna.wd5.myworkdayjobs.com/wday/cxs/cigna/cignacareers/jobs"
   },
   {
    "name": "Nvidia",
@@ -204,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -262,9 +252,14 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 15,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
+   "state": "ok",
+   "jobs": 14,
+   "error": null,
+   "fetched": 43,
+   "matched": 15,
+   "restricted_removed": 0,
+   "unscreened": 6,
+   "listed": 14
   },
   {
    "name": "American Express",
@@ -285,7 +280,7 @@
    "state": "ok",
    "jobs": 96,
    "error": null,
-   "fetched": 307,
+   "fetched": 306,
    "matched": 172,
    "restricted_removed": 0,
    "unscreened": 92,
@@ -379,7 +374,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -398,13 +393,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 75,
+   "jobs": 74,
    "error": null,
    "fetched": 318,
    "matched": 108,
    "restricted_removed": 6,
    "unscreened": 28,
-   "listed": 75
+   "listed": 74
   },
   {
    "name": "Visa",
@@ -538,13 +533,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 25,
+   "jobs": 26,
    "error": null,
-   "fetched": 45,
-   "matched": 28,
+   "fetched": 46,
+   "matched": 29,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 25
+   "listed": 26
   },
   {
    "name": "DoorDash",
@@ -555,7 +550,7 @@
    "state": "ok",
    "jobs": 54,
    "error": null,
-   "fetched": 397,
+   "fetched": 401,
    "matched": 54,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -623,13 +618,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 16,
+   "jobs": 17,
    "error": null,
-   "fetched": 298,
-   "matched": 16,
+   "fetched": 306,
+   "matched": 17,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 16
+   "listed": 17
   },
   {
    "name": "Palo Alto Networks",
@@ -655,7 +650,7 @@
    "state": "ok",
    "jobs": 60,
    "error": null,
-   "fetched": 220,
+   "fetched": 218,
    "matched": 98,
    "restricted_removed": 1,
    "unscreened": 18,
@@ -1160,7 +1155,7 @@
    "state": "ok",
    "jobs": 247,
    "error": null,
-   "fetched": 898,
+   "fetched": 896,
    "matched": 269,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1175,7 +1170,7 @@
    "state": "ok",
    "jobs": 112,
    "error": null,
-   "fetched": 773,
+   "fetched": 775,
    "matched": 177,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1190,7 +1185,7 @@
    "state": "ok",
    "jobs": 83,
    "error": null,
-   "fetched": 737,
+   "fetched": 739,
    "matched": 101,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1220,7 +1215,7 @@
    "state": "ok",
    "jobs": 29,
    "error": null,
-   "fetched": 247,
+   "fetched": 246,
    "matched": 29,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1233,13 +1228,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 33,
+   "jobs": 32,
    "error": null,
-   "fetched": 162,
-   "matched": 48,
+   "fetched": 161,
+   "matched": 47,
    "restricted_removed": 11,
    "unscreened": 0,
-   "listed": 33
+   "listed": 32
   },
   {
    "name": "Notion",
