@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T05:35:16Z",
+ "generated_at": "2026-12-18T12:58:30Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 324,
+   "jobs": 323,
    "error": null,
-   "fetched": 584,
-   "matched": 471,
+   "fetched": 583,
+   "matched": 469,
    "restricted_removed": 95,
    "unscreened": 0,
-   "listed": 324
+   "listed": 323
   },
   {
    "name": "Walmart",
@@ -62,9 +62,14 @@
    "careers_url": "https://jobs.cvshealth.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 27,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
+   "state": "ok",
+   "jobs": 33,
+   "error": null,
+   "fetched": 112,
+   "matched": 44,
+   "restricted_removed": 0,
+   "unscreened": 29,
+   "listed": 33
   },
   {
    "name": "Berkshire Hathaway (GEICO)",
@@ -194,7 +199,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -273,13 +278,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 92,
+   "jobs": 94,
    "error": null,
-   "fetched": 301,
-   "matched": 171,
+   "fetched": 302,
+   "matched": 173,
    "restricted_removed": 0,
-   "unscreened": 91,
-   "listed": 92
+   "unscreened": 93,
+   "listed": 94
   },
   {
    "name": "IBM",
@@ -299,7 +304,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -390,10 +395,10 @@
    "state": "ok",
    "jobs": 75,
    "error": null,
-   "fetched": 316,
-   "matched": 106,
+   "fetched": 313,
+   "matched": 105,
    "restricted_removed": 6,
-   "unscreened": 26,
+   "unscreened": 25,
    "listed": 75
   },
   {
@@ -528,13 +533,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 25,
+   "jobs": 24,
    "error": null,
-   "fetched": 45,
-   "matched": 28,
+   "fetched": 43,
+   "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 25
+   "listed": 24
   },
   {
    "name": "DoorDash",
@@ -545,7 +550,7 @@
    "state": "ok",
    "jobs": 52,
    "error": null,
-   "fetched": 403,
+   "fetched": 405,
    "matched": 52,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -615,7 +620,7 @@
    "state": "ok",
    "jobs": 17,
    "error": null,
-   "fetched": 308,
+   "fetched": 311,
    "matched": 17,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -645,7 +650,7 @@
    "state": "ok",
    "jobs": 60,
    "error": null,
-   "fetched": 218,
+   "fetched": 217,
    "matched": 98,
    "restricted_removed": 1,
    "unscreened": 18,
@@ -1150,7 +1155,7 @@
    "state": "ok",
    "jobs": 249,
    "error": null,
-   "fetched": 890,
+   "fetched": 892,
    "matched": 271,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1165,7 +1170,7 @@
    "state": "ok",
    "jobs": 106,
    "error": null,
-   "fetched": 755,
+   "fetched": 752,
    "matched": 158,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1180,7 +1185,7 @@
    "state": "ok",
    "jobs": 83,
    "error": null,
-   "fetched": 742,
+   "fetched": 741,
    "matched": 100,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1193,13 +1198,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 155,
+   "jobs": 154,
    "error": null,
-   "fetched": 720,
-   "matched": 168,
+   "fetched": 719,
+   "matched": 167,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 155
+   "listed": 154
   },
   {
    "name": "Crusoe",
@@ -1280,7 +1285,7 @@
    "state": "ok",
    "jobs": 33,
    "error": null,
-   "fetched": 121,
+   "fetched": 120,
    "matched": 33,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1335,7 +1340,7 @@
    "state": "ok",
    "jobs": 63,
    "error": null,
-   "fetched": 151,
+   "fetched": 152,
    "matched": 65,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1495,7 +1500,7 @@
    "state": "ok",
    "jobs": 5,
    "error": null,
-   "fetched": 104,
+   "fetched": 95,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
