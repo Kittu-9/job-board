@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:28:11Z",
+ "generated_at": "2026-12-19T21:27:42Z",
  "companies": [
   {
    "name": "Amazon",
@@ -194,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -545,7 +545,7 @@
    "state": "ok",
    "jobs": 52,
    "error": null,
-   "fetched": 389,
+   "fetched": 388,
    "matched": 52,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1150,7 +1150,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 908,
+   "fetched": 906,
    "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1280,7 +1280,7 @@
    "state": "ok",
    "jobs": 27,
    "error": null,
-   "fetched": 111,
+   "fetched": 104,
    "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1455,7 +1455,7 @@
    "state": "ok",
    "jobs": 11,
    "error": null,
-   "fetched": 61,
+   "fetched": 60,
    "matched": 11,
    "restricted_removed": 0,
    "unscreened": 0,
