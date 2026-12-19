@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T05:25:50Z",
+ "generated_at": "2026-12-19T12:28:11Z",
  "companies": [
   {
    "name": "Amazon",
@@ -194,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -545,7 +545,7 @@
    "state": "ok",
    "jobs": 52,
    "error": null,
-   "fetched": 388,
+   "fetched": 389,
    "matched": 52,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1178,13 +1178,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 84,
+   "jobs": 83,
    "error": null,
-   "fetched": 742,
-   "matched": 101,
+   "fetched": 741,
+   "matched": 100,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 84
+   "listed": 83
   },
   {
    "name": "Anthropic",
@@ -1195,7 +1195,7 @@
    "state": "ok",
    "jobs": 156,
    "error": null,
-   "fetched": 727,
+   "fetched": 726,
    "matched": 169,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1255,7 +1255,7 @@
    "state": "ok",
    "jobs": 31,
    "error": null,
-   "fetched": 179,
+   "fetched": 183,
    "matched": 31,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1310,7 +1310,7 @@
    "state": "ok",
    "jobs": 27,
    "error": null,
-   "fetched": 88,
+   "fetched": 87,
    "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
