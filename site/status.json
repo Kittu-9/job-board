@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:27:42Z",
+ "generated_at": "2026-12-20T05:15:43Z",
  "companies": [
   {
    "name": "Amazon",
@@ -528,13 +528,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 24,
+   "jobs": 23,
    "error": null,
-   "fetched": 43,
-   "matched": 27,
+   "fetched": 42,
+   "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 24
+   "listed": 23
   },
   {
    "name": "DoorDash",
@@ -1195,7 +1195,7 @@
    "state": "ok",
    "jobs": 156,
    "error": null,
-   "fetched": 726,
+   "fetched": 727,
    "matched": 169,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1210,7 +1210,7 @@
    "state": "ok",
    "jobs": 29,
    "error": null,
-   "fetched": 246,
+   "fetched": 245,
    "matched": 29,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1240,7 +1240,7 @@
    "state": "ok",
    "jobs": 24,
    "error": null,
-   "fetched": 173,
+   "fetched": 172,
    "matched": 25,
    "restricted_removed": 0,
    "unscreened": 0,
