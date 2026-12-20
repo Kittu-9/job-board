@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T05:15:43Z",
+ "generated_at": "2026-12-20T12:34:34Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 328,
+   "jobs": 327,
    "error": null,
-   "fetched": 590,
-   "matched": 477,
-   "restricted_removed": 94,
+   "fetched": 588,
+   "matched": 476,
+   "restricted_removed": 93,
    "unscreened": 0,
-   "listed": 328
+   "listed": 327
   },
   {
    "name": "Walmart",
@@ -252,9 +252,14 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
+   "state": "ok",
    "jobs": 14,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
+   "error": null,
+   "fetched": 41,
+   "matched": 14,
+   "restricted_removed": 0,
+   "unscreened": 8,
+   "listed": 14
   },
   {
    "name": "American Express",
@@ -1150,7 +1155,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 906,
+   "fetched": 904,
    "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1195,7 +1200,7 @@
    "state": "ok",
    "jobs": 156,
    "error": null,
-   "fetched": 727,
+   "fetched": 725,
    "matched": 169,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1350,7 +1355,7 @@
    "state": "ok",
    "jobs": 21,
    "error": null,
-   "fetched": 82,
+   "fetched": 81,
    "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
