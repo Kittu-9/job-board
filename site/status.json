@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T12:34:34Z",
+ "generated_at": "2026-12-20T21:44:26Z",
  "companies": [
   {
    "name": "Amazon",
@@ -252,14 +252,9 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 14,
-   "error": null,
-   "fetched": 41,
-   "matched": 14,
-   "restricted_removed": 0,
-   "unscreened": 8,
-   "listed": 14
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
   },
   {
    "name": "American Express",
@@ -304,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -397,7 +392,7 @@
    "error": null,
    "fetched": 314,
    "matched": 106,
-   "restricted_removed": 5,
+   "restricted_removed": 6,
    "unscreened": 26,
    "listed": 73
   },
@@ -1170,7 +1165,7 @@
    "state": "ok",
    "jobs": 106,
    "error": null,
-   "fetched": 745,
+   "fetched": 744,
    "matched": 159,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1185,7 +1180,7 @@
    "state": "ok",
    "jobs": 83,
    "error": null,
-   "fetched": 741,
+   "fetched": 740,
    "matched": 100,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1200,7 +1195,7 @@
    "state": "ok",
    "jobs": 156,
    "error": null,
-   "fetched": 725,
+   "fetched": 724,
    "matched": 169,
    "restricted_removed": 3,
    "unscreened": 0,
