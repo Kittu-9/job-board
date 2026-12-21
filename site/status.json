@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T21:44:26Z",
+ "generated_at": "2026-12-21T05:52:11Z",
  "companies": [
   {
    "name": "Amazon",
@@ -132,9 +132,14 @@
    "careers_url": "https://careers.bankofamerica.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
+   "state": "ok",
    "jobs": 25,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs"
+   "error": null,
+   "fetched": 64,
+   "matched": 26,
+   "restricted_removed": 0,
+   "unscreened": 17,
+   "listed": 25
   },
   {
    "name": "Ford",
@@ -275,7 +280,7 @@
    "state": "ok",
    "jobs": 89,
    "error": null,
-   "fetched": 300,
+   "fetched": 299,
    "matched": 162,
    "restricted_removed": 0,
    "unscreened": 82,
@@ -299,7 +304,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -530,7 +535,7 @@
    "state": "ok",
    "jobs": 23,
    "error": null,
-   "fetched": 42,
+   "fetched": 41,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -613,13 +618,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 17,
+   "jobs": 15,
    "error": null,
-   "fetched": 315,
-   "matched": 17,
+   "fetched": 312,
+   "matched": 15,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 17
+   "listed": 15
   },
   {
    "name": "Palo Alto Networks",
@@ -1150,7 +1155,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 904,
+   "fetched": 905,
    "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1165,7 +1170,7 @@
    "state": "ok",
    "jobs": 106,
    "error": null,
-   "fetched": 744,
+   "fetched": 745,
    "matched": 159,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1180,8 +1185,8 @@
    "state": "ok",
    "jobs": 83,
    "error": null,
-   "fetched": 740,
-   "matched": 100,
+   "fetched": 738,
+   "matched": 99,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 83
@@ -1310,7 +1315,7 @@
    "state": "ok",
    "jobs": 27,
    "error": null,
-   "fetched": 87,
+   "fetched": 86,
    "matched": 27,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1410,8 +1415,8 @@
    "state": "ok",
    "jobs": 28,
    "error": null,
-   "fetched": 94,
-   "matched": 33,
+   "fetched": 95,
+   "matched": 34,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 28
@@ -1478,13 +1483,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 14,
+   "jobs": 13,
    "error": null,
-   "fetched": 81,
-   "matched": 18,
+   "fetched": 80,
+   "matched": 17,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 14
+   "listed": 13
   },
   {
    "name": "Tailscale",
