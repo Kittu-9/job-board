@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:13:21Z",
+ "generated_at": "2026-12-23T14:01:31Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 334,
+   "jobs": 335,
    "error": null,
    "fetched": 590,
    "matched": 477,
    "restricted_removed": 87,
    "unscreened": 0,
-   "listed": 334
+   "listed": 335
   },
   {
    "name": "Walmart",
@@ -273,13 +273,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 93,
+   "jobs": 94,
    "error": null,
-   "fetched": 302,
+   "fetched": 301,
    "matched": 167,
    "restricted_removed": 0,
    "unscreened": 87,
-   "listed": 93
+   "listed": 94
   },
   {
    "name": "IBM",
@@ -299,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -369,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -390,7 +390,7 @@
    "state": "ok",
    "jobs": 70,
    "error": null,
-   "fetched": 286,
+   "fetched": 285,
    "matched": 95,
    "restricted_removed": 5,
    "unscreened": 15,
@@ -530,7 +530,7 @@
    "state": "ok",
    "jobs": 18,
    "error": null,
-   "fetched": 39,
+   "fetched": 38,
    "matched": 23,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -545,7 +545,7 @@
    "state": "ok",
    "jobs": 54,
    "error": null,
-   "fetched": 391,
+   "fetched": 393,
    "matched": 54,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -615,7 +615,7 @@
    "state": "ok",
    "jobs": 13,
    "error": null,
-   "fetched": 301,
+   "fetched": 299,
    "matched": 14,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1150,7 +1150,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 892,
+   "fetched": 891,
    "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1165,7 +1165,7 @@
    "state": "ok",
    "jobs": 104,
    "error": null,
-   "fetched": 727,
+   "fetched": 729,
    "matched": 156,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1278,13 +1278,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 27,
+   "jobs": 22,
    "error": null,
-   "fetched": 102,
-   "matched": 27,
+   "fetched": 97,
+   "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 27
+   "listed": 22
   },
   {
    "name": "Cohere",
@@ -1378,13 +1378,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 22,
+   "jobs": 21,
    "error": null,
-   "fetched": 80,
-   "matched": 22,
+   "fetched": 79,
+   "matched": 21,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 22
+   "listed": 21
   },
   {
    "name": "Baseten",
