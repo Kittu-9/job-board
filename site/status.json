@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:12:02Z",
+ "generated_at": "2026-12-24T06:21:01Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 336,
+   "jobs": 334,
    "error": null,
    "fetched": 591,
    "matched": 476,
-   "restricted_removed": 87,
+   "restricted_removed": 90,
    "unscreened": 0,
-   "listed": 336
+   "listed": 334
   },
   {
    "name": "Walmart",
@@ -132,14 +132,9 @@
    "careers_url": "https://careers.bankofamerica.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 20,
-   "error": null,
-   "fetched": 58,
-   "matched": 21,
-   "restricted_removed": 0,
-   "unscreened": 8,
-   "listed": 20
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs"
   },
   {
    "name": "Ford",
@@ -257,9 +252,14 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 14,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
+   "state": "ok",
+   "jobs": 12,
+   "error": null,
+   "fetched": 38,
+   "matched": 12,
+   "restricted_removed": 0,
+   "unscreened": 6,
+   "listed": 12
   },
   {
    "name": "American Express",
@@ -304,7 +304,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -620,7 +620,7 @@
    "state": "ok",
    "jobs": 13,
    "error": null,
-   "fetched": 300,
+   "fetched": 298,
    "matched": 14,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1168,13 +1168,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 105,
+   "jobs": 106,
    "error": null,
-   "fetched": 724,
-   "matched": 157,
+   "fetched": 723,
+   "matched": 158,
    "restricted_removed": 10,
    "unscreened": 0,
-   "listed": 105
+   "listed": 106
   },
   {
    "name": "Stripe",
@@ -1230,7 +1230,7 @@
    "state": "ok",
    "jobs": 28,
    "error": null,
-   "fetched": 147,
+   "fetched": 146,
    "matched": 42,
    "restricted_removed": 11,
    "unscreened": 0,
@@ -1315,7 +1315,7 @@
    "state": "ok",
    "jobs": 26,
    "error": null,
-   "fetched": 72,
+   "fetched": 70,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1400,7 +1400,7 @@
    "state": "ok",
    "jobs": 37,
    "error": null,
-   "fetched": 116,
+   "fetched": 118,
    "matched": 39,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1498,13 +1498,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 6,
+   "jobs": 7,
    "error": null,
-   "fetched": 100,
-   "matched": 12,
+   "fetched": 102,
+   "matched": 14,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 6
+   "listed": 7
   },
   {
    "name": "Suno",
