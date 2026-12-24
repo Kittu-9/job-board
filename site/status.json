@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:21:01Z",
+ "generated_at": "2026-12-24T18:54:32Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 334,
+   "jobs": 333,
    "error": null,
    "fetched": 591,
-   "matched": 476,
-   "restricted_removed": 90,
+   "matched": 477,
+   "restricted_removed": 91,
    "unscreened": 0,
-   "listed": 334
+   "listed": 333
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -212,9 +212,14 @@
    "careers_url": "https://www.morganstanley.com/careers",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
+   "state": "ok",
    "jobs": 42,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
+   "error": null,
+   "fetched": 121,
+   "matched": 44,
+   "restricted_removed": 0,
+   "unscreened": 24,
+   "listed": 42
   },
   {
    "name": "Tesla",
@@ -252,14 +257,9 @@
    "careers_url": "https://talent.lowes.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 12,
-   "error": null,
-   "fetched": 38,
-   "matched": 12,
-   "restricted_removed": 0,
-   "unscreened": 6,
-   "listed": 12
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs"
   },
   {
    "name": "American Express",
@@ -281,9 +281,9 @@
    "jobs": 92,
    "error": null,
    "fetched": 297,
-   "matched": 164,
+   "matched": 166,
    "restricted_removed": 0,
-   "unscreened": 84,
+   "unscreened": 86,
    "listed": 92
   },
   {
@@ -395,7 +395,7 @@
    "state": "ok",
    "jobs": 69,
    "error": null,
-   "fetched": 283,
+   "fetched": 282,
    "matched": 91,
    "restricted_removed": 5,
    "unscreened": 11,
@@ -550,7 +550,7 @@
    "state": "ok",
    "jobs": 53,
    "error": null,
-   "fetched": 393,
+   "fetched": 394,
    "matched": 53,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1155,7 +1155,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 885,
+   "fetched": 877,
    "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1168,13 +1168,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 106,
+   "jobs": 107,
    "error": null,
-   "fetched": 723,
-   "matched": 158,
+   "fetched": 720,
+   "matched": 159,
    "restricted_removed": 10,
    "unscreened": 0,
-   "listed": 106
+   "listed": 107
   },
   {
    "name": "Stripe",
@@ -1185,7 +1185,7 @@
    "state": "ok",
    "jobs": 80,
    "error": null,
-   "fetched": 726,
+   "fetched": 724,
    "matched": 96,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1230,7 +1230,7 @@
    "state": "ok",
    "jobs": 28,
    "error": null,
-   "fetched": 146,
+   "fetched": 145,
    "matched": 42,
    "restricted_removed": 11,
    "unscreened": 0,
@@ -1300,7 +1300,7 @@
    "state": "ok",
    "jobs": 40,
    "error": null,
-   "fetched": 139,
+   "fetched": 140,
    "matched": 44,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1315,7 +1315,7 @@
    "state": "ok",
    "jobs": 26,
    "error": null,
-   "fetched": 70,
+   "fetched": 69,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1400,7 +1400,7 @@
    "state": "ok",
    "jobs": 37,
    "error": null,
-   "fetched": 118,
+   "fetched": 117,
    "matched": 39,
    "restricted_removed": 0,
    "unscreened": 0,
