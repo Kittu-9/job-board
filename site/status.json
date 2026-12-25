@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:23:09Z",
+ "generated_at": "2026-12-25T18:48:41Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 334,
+   "jobs": 333,
    "error": null,
-   "fetched": 590,
-   "matched": 477,
-   "restricted_removed": 90,
+   "fetched": 588,
+   "matched": 475,
+   "restricted_removed": 89,
    "unscreened": 0,
-   "listed": 334
+   "listed": 333
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -194,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -299,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -390,7 +390,7 @@
    "state": "ok",
    "jobs": 68,
    "error": null,
-   "fetched": 282,
+   "fetched": 281,
    "matched": 90,
    "restricted_removed": 5,
    "unscreened": 10,
@@ -1310,7 +1310,7 @@
    "state": "ok",
    "jobs": 26,
    "error": null,
-   "fetched": 68,
+   "fetched": 66,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
