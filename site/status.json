@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:54:32Z",
+ "generated_at": "2026-12-25T06:23:09Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 333,
+   "jobs": 334,
    "error": null,
-   "fetched": 591,
+   "fetched": 590,
    "matched": 477,
-   "restricted_removed": 91,
+   "restricted_removed": 90,
    "unscreened": 0,
-   "listed": 333
+   "listed": 334
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -212,14 +212,9 @@
    "careers_url": "https://www.morganstanley.com/careers",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 42,
-   "error": null,
-   "fetched": 121,
-   "matched": 44,
-   "restricted_removed": 0,
-   "unscreened": 24,
-   "listed": 42
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
   },
   {
    "name": "Tesla",
@@ -281,9 +276,9 @@
    "jobs": 92,
    "error": null,
    "fetched": 297,
-   "matched": 166,
+   "matched": 165,
    "restricted_removed": 0,
-   "unscreened": 86,
+   "unscreened": 85,
    "listed": 92
   },
   {
@@ -393,13 +388,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 69,
+   "jobs": 68,
    "error": null,
    "fetched": 282,
-   "matched": 91,
+   "matched": 90,
    "restricted_removed": 5,
-   "unscreened": 11,
-   "listed": 69
+   "unscreened": 10,
+   "listed": 68
   },
   {
    "name": "Visa",
@@ -535,7 +530,7 @@
    "state": "ok",
    "jobs": 17,
    "error": null,
-   "fetched": 37,
+   "fetched": 36,
    "matched": 22,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -550,7 +545,7 @@
    "state": "ok",
    "jobs": 53,
    "error": null,
-   "fetched": 394,
+   "fetched": 395,
    "matched": 53,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -620,7 +615,7 @@
    "state": "ok",
    "jobs": 13,
    "error": null,
-   "fetched": 298,
+   "fetched": 297,
    "matched": 14,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -650,7 +645,7 @@
    "state": "ok",
    "jobs": 52,
    "error": null,
-   "fetched": 183,
+   "fetched": 182,
    "matched": 63,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1155,7 +1150,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 877,
+   "fetched": 878,
    "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1170,7 +1165,7 @@
    "state": "ok",
    "jobs": 107,
    "error": null,
-   "fetched": 720,
+   "fetched": 719,
    "matched": 159,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1185,7 +1180,7 @@
    "state": "ok",
    "jobs": 80,
    "error": null,
-   "fetched": 724,
+   "fetched": 721,
    "matched": 96,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1298,13 +1293,13 @@
    "feed": "ashby",
    "verified": true,
    "state": "ok",
-   "jobs": 40,
+   "jobs": 41,
    "error": null,
-   "fetched": 140,
-   "matched": 44,
+   "fetched": 141,
+   "matched": 45,
    "restricted_removed": 3,
    "unscreened": 0,
-   "listed": 40
+   "listed": 41
   },
   {
    "name": "ElevenLabs",
@@ -1315,7 +1310,7 @@
    "state": "ok",
    "jobs": 26,
    "error": null,
-   "fetched": 69,
+   "fetched": 68,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1400,7 +1395,7 @@
    "state": "ok",
    "jobs": 37,
    "error": null,
-   "fetched": 117,
+   "fetched": 118,
    "matched": 39,
    "restricted_removed": 0,
    "unscreened": 0,
