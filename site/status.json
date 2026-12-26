@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:10:06Z",
+ "generated_at": "2026-12-26T13:24:59Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 333,
+   "jobs": 334,
    "error": null,
-   "fetched": 588,
-   "matched": 475,
-   "restricted_removed": 89,
+   "fetched": 590,
+   "matched": 476,
+   "restricted_removed": 90,
    "unscreened": 0,
-   "listed": 333
+   "listed": 334
   },
   {
    "name": "Walmart",
@@ -369,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
