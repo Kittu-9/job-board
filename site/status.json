@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:48:41Z",
+ "generated_at": "2026-12-26T06:10:06Z",
  "companies": [
   {
    "name": "Amazon",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -194,7 +194,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://comcast.wd5.myworkdayjobs.com/wday/cxs/comcast/Comcast_Careers/jobs"
   },
   {
    "name": "Wells Fargo",
@@ -273,13 +273,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 92,
+   "jobs": 93,
    "error": null,
    "fetched": 297,
-   "matched": 165,
+   "matched": 166,
    "restricted_removed": 0,
-   "unscreened": 85,
-   "listed": 92
+   "unscreened": 86,
+   "listed": 93
   },
   {
    "name": "IBM",
@@ -299,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -369,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
