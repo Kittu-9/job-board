@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T13:24:59Z",
+ "generated_at": "2026-12-26T22:00:09Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 334,
+   "jobs": 333,
    "error": null,
-   "fetched": 590,
-   "matched": 476,
+   "fetched": 589,
+   "matched": 475,
    "restricted_removed": 90,
    "unscreened": 0,
-   "listed": 334
+   "listed": 333
   },
   {
    "name": "Walmart",
@@ -299,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -388,13 +388,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 68,
+   "jobs": 67,
    "error": null,
    "fetched": 281,
-   "matched": 90,
+   "matched": 89,
    "restricted_removed": 5,
-   "unscreened": 10,
-   "listed": 68
+   "unscreened": 9,
+   "listed": 67
   },
   {
    "name": "Visa",
@@ -1195,7 +1195,7 @@
    "state": "ok",
    "jobs": 155,
    "error": null,
-   "fetched": 736,
+   "fetched": 738,
    "matched": 168,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1380,7 +1380,7 @@
    "state": "ok",
    "jobs": 21,
    "error": null,
-   "fetched": 78,
+   "fetched": 77,
    "matched": 21,
    "restricted_removed": 0,
    "unscreened": 0,
