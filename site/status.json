@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T13:35:23Z",
+ "generated_at": "2026-12-27T22:26:22Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 333,
+   "jobs": 334,
    "error": null,
    "fetched": 589,
    "matched": 475,
    "restricted_removed": 90,
    "unscreened": 0,
-   "listed": 333
+   "listed": 334
   },
   {
    "name": "Walmart",
@@ -530,8 +530,8 @@
    "state": "ok",
    "jobs": 17,
    "error": null,
-   "fetched": 36,
-   "matched": 22,
+   "fetched": 34,
+   "matched": 20,
    "restricted_removed": 0,
    "unscreened": 0,
    "listed": 17
@@ -1150,7 +1150,7 @@
    "state": "ok",
    "jobs": 250,
    "error": null,
-   "fetched": 878,
+   "fetched": 877,
    "matched": 273,
    "restricted_removed": 4,
    "unscreened": 0,
@@ -1165,7 +1165,7 @@
    "state": "ok",
    "jobs": 105,
    "error": null,
-   "fetched": 717,
+   "fetched": 716,
    "matched": 157,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1180,7 +1180,7 @@
    "state": "ok",
    "jobs": 80,
    "error": null,
-   "fetched": 721,
+   "fetched": 722,
    "matched": 96,
    "restricted_removed": 0,
    "unscreened": 0,
