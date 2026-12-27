@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:00:09Z",
+ "generated_at": "2026-12-27T05:57:51Z",
  "companies": [
   {
    "name": "Amazon",
@@ -299,7 +299,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://lilly.wd5.myworkdayjobs.com/wday/cxs/lilly/LLY/jobs"
   },
   {
    "name": "Oracle",
@@ -369,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -1163,13 +1163,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 107,
+   "jobs": 105,
    "error": null,
-   "fetched": 719,
-   "matched": 159,
+   "fetched": 717,
+   "matched": 157,
    "restricted_removed": 10,
    "unscreened": 0,
-   "listed": 107
+   "listed": 105
   },
   {
    "name": "Stripe",
@@ -1225,7 +1225,7 @@
    "state": "ok",
    "jobs": 28,
    "error": null,
-   "fetched": 145,
+   "fetched": 150,
    "matched": 42,
    "restricted_removed": 11,
    "unscreened": 0,
@@ -1335,7 +1335,7 @@
    "state": "ok",
    "jobs": 62,
    "error": null,
-   "fetched": 152,
+   "fetched": 153,
    "matched": 64,
    "restricted_removed": 0,
    "unscreened": 0,
