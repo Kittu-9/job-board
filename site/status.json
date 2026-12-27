@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:57:51Z",
+ "generated_at": "2026-12-27T13:35:23Z",
  "companies": [
   {
    "name": "Amazon",
@@ -369,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
