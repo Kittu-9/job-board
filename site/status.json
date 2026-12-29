@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:21:39Z",
+ "generated_at": "2026-12-29T20:07:26Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 334,
+   "jobs": 333,
    "error": null,
-   "fetched": 589,
-   "matched": 475,
-   "restricted_removed": 90,
+   "fetched": 588,
+   "matched": 474,
+   "restricted_removed": 89,
    "unscreened": 0,
-   "listed": 334
+   "listed": 333
   },
   {
    "name": "Walmart",
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -62,14 +62,9 @@
    "careers_url": "https://jobs.cvshealth.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 31,
-   "error": null,
-   "fetched": 116,
-   "matched": 53,
-   "restricted_removed": 0,
-   "unscreened": 22,
-   "listed": 31
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
   },
   {
    "name": "Berkshire Hathaway (GEICO)",
@@ -137,14 +132,9 @@
    "careers_url": "https://careers.bankofamerica.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 20,
-   "error": null,
-   "fetched": 61,
-   "matched": 21,
-   "restricted_removed": 0,
-   "unscreened": 12,
-   "listed": 20
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs"
   },
   {
    "name": "Ford",
@@ -222,14 +212,9 @@
    "careers_url": "https://www.morganstanley.com/careers",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 42,
-   "error": null,
-   "fetched": 120,
-   "matched": 44,
-   "restricted_removed": 0,
-   "unscreened": 12,
-   "listed": 42
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
   },
   {
    "name": "Tesla",
@@ -290,10 +275,10 @@
    "state": "ok",
    "jobs": 94,
    "error": null,
-   "fetched": 294,
-   "matched": 167,
+   "fetched": 293,
+   "matched": 168,
    "restricted_removed": 0,
-   "unscreened": 87,
+   "unscreened": 88,
    "listed": 94
   },
   {
@@ -384,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -406,9 +391,9 @@
    "jobs": 68,
    "error": null,
    "fetched": 279,
-   "matched": 88,
-   "restricted_removed": 5,
-   "unscreened": 8,
+   "matched": 86,
+   "restricted_removed": 4,
+   "unscreened": 6,
    "listed": 68
   },
   {
@@ -543,13 +528,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 17,
+   "jobs": 16,
    "error": null,
-   "fetched": 31,
-   "matched": 19,
+   "fetched": 29,
+   "matched": 18,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 17
+   "listed": 16
   },
   {
    "name": "DoorDash",
@@ -558,13 +543,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 53,
+   "jobs": 54,
    "error": null,
    "fetched": 395,
-   "matched": 53,
+   "matched": 54,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 53
+   "listed": 54
   },
   {
    "name": "ServiceNow",
@@ -1180,7 +1165,7 @@
    "state": "ok",
    "jobs": 104,
    "error": null,
-   "fetched": 699,
+   "fetched": 690,
    "matched": 148,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1193,13 +1178,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 78,
+   "jobs": 77,
    "error": null,
    "fetched": 720,
-   "matched": 93,
+   "matched": 92,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 78
+   "listed": 77
   },
   {
    "name": "Anthropic",
@@ -1225,7 +1210,7 @@
    "state": "ok",
    "jobs": 30,
    "error": null,
-   "fetched": 241,
+   "fetched": 238,
    "matched": 30,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1325,7 +1310,7 @@
    "state": "ok",
    "jobs": 26,
    "error": null,
-   "fetched": 65,
+   "fetched": 67,
    "matched": 26,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1493,13 +1478,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 13,
+   "jobs": 14,
    "error": null,
-   "fetched": 82,
-   "matched": 17,
+   "fetched": 83,
+   "matched": 18,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 13
+   "listed": 14
   },
   {
    "name": "Tailscale",
@@ -1510,7 +1495,7 @@
    "state": "ok",
    "jobs": 7,
    "error": null,
-   "fetched": 104,
+   "fetched": 103,
    "matched": 14,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1523,13 +1508,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 21,
+   "jobs": 19,
    "error": null,
-   "fetched": 44,
-   "matched": 21,
+   "fetched": 42,
+   "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 21
+   "listed": 19
   },
   {
    "name": "xAI",
