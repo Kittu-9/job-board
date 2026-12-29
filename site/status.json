@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:40:20Z",
+ "generated_at": "2026-12-29T07:21:39Z",
  "companies": [
   {
    "name": "Amazon",
@@ -10,7 +10,7 @@
    "state": "ok",
    "jobs": 334,
    "error": null,
-   "fetched": 590,
+   "fetched": 589,
    "matched": 475,
    "restricted_removed": 90,
    "unscreened": 0,
@@ -24,7 +24,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://walmart.wd5.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs"
   },
   {
    "name": "UnitedHealth Group (Optum)",
@@ -62,9 +62,14 @@
    "careers_url": "https://jobs.cvshealth.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 33,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
+   "state": "ok",
+   "jobs": 31,
+   "error": null,
+   "fetched": 116,
+   "matched": 53,
+   "restricted_removed": 0,
+   "unscreened": 22,
+   "listed": 31
   },
   {
    "name": "Berkshire Hathaway (GEICO)",
@@ -132,9 +137,14 @@
    "careers_url": "https://careers.bankofamerica.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
+   "state": "ok",
    "jobs": 20,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs"
+   "error": null,
+   "fetched": 61,
+   "matched": 21,
+   "restricted_removed": 0,
+   "unscreened": 12,
+   "listed": 20
   },
   {
    "name": "Ford",
@@ -212,9 +222,14 @@
    "careers_url": "https://www.morganstanley.com/careers",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
+   "state": "ok",
    "jobs": 42,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs"
+   "error": null,
+   "fetched": 120,
+   "matched": 44,
+   "restricted_removed": 0,
+   "unscreened": 12,
+   "listed": 42
   },
   {
    "name": "Tesla",
@@ -275,7 +290,7 @@
    "state": "ok",
    "jobs": 94,
    "error": null,
-   "fetched": 295,
+   "fetched": 294,
    "matched": 167,
    "restricted_removed": 0,
    "unscreened": 87,
@@ -369,7 +384,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -388,13 +403,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 67,
+   "jobs": 68,
    "error": null,
-   "fetched": 280,
-   "matched": 87,
+   "fetched": 279,
+   "matched": 88,
    "restricted_removed": 5,
-   "unscreened": 7,
-   "listed": 67
+   "unscreened": 8,
+   "listed": 68
   },
   {
    "name": "Visa",
@@ -530,7 +545,7 @@
    "state": "ok",
    "jobs": 17,
    "error": null,
-   "fetched": 32,
+   "fetched": 31,
    "matched": 19,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1165,7 +1180,7 @@
    "state": "ok",
    "jobs": 104,
    "error": null,
-   "fetched": 701,
+   "fetched": 699,
    "matched": 148,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1178,13 +1193,13 @@
    "feed": "greenhouse",
    "verified": false,
    "state": "ok",
-   "jobs": 79,
+   "jobs": 78,
    "error": null,
-   "fetched": 721,
-   "matched": 94,
+   "fetched": 720,
+   "matched": 93,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 79
+   "listed": 78
   },
   {
    "name": "Anthropic",
@@ -1195,7 +1210,7 @@
    "state": "ok",
    "jobs": 155,
    "error": null,
-   "fetched": 738,
+   "fetched": 737,
    "matched": 168,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1495,7 +1510,7 @@
    "state": "ok",
    "jobs": 7,
    "error": null,
-   "fetched": 102,
+   "fetched": 104,
    "matched": 14,
    "restricted_removed": 0,
    "unscreened": 0,
