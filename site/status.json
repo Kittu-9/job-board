@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:43:35Z",
+ "generated_at": "2026-12-31T06:45:02Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 331,
+   "jobs": 330,
    "error": null,
    "fetched": 590,
    "matched": 474,
    "restricted_removed": 89,
    "unscreened": 0,
-   "listed": 331
+   "listed": 330
   },
   {
    "name": "Walmart",
@@ -390,7 +390,7 @@
    "state": "ok",
    "jobs": 68,
    "error": null,
-   "fetched": 279,
+   "fetched": 278,
    "matched": 86,
    "restricted_removed": 4,
    "unscreened": 6,
@@ -528,13 +528,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 14,
+   "jobs": 13,
    "error": null,
-   "fetched": 27,
-   "matched": 16,
+   "fetched": 26,
+   "matched": 15,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 14
+   "listed": 13
   },
   {
    "name": "DoorDash",
@@ -1165,7 +1165,7 @@
    "state": "ok",
    "jobs": 104,
    "error": null,
-   "fetched": 683,
+   "fetched": 684,
    "matched": 148,
    "restricted_removed": 10,
    "unscreened": 0,
@@ -1180,7 +1180,7 @@
    "state": "ok",
    "jobs": 77,
    "error": null,
-   "fetched": 718,
+   "fetched": 717,
    "matched": 92,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1255,7 +1255,7 @@
    "state": "ok",
    "jobs": 31,
    "error": null,
-   "fetched": 176,
+   "fetched": 175,
    "matched": 31,
    "restricted_removed": 0,
    "unscreened": 0,
