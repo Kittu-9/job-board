@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:11:47Z",
+ "generated_at": "2027-01-01T19:59:56Z",
  "companies": [
   {
    "name": "Amazon",
@@ -10,7 +10,7 @@
    "state": "ok",
    "jobs": 329,
    "error": null,
-   "fetched": 590,
+   "fetched": 591,
    "matched": 473,
    "restricted_removed": 89,
    "unscreened": 0,
@@ -62,14 +62,9 @@
    "careers_url": "https://jobs.cvshealth.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 25,
-   "error": null,
-   "fetched": 84,
-   "matched": 44,
-   "restricted_removed": 0,
-   "unscreened": 22,
-   "listed": 25
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
   },
   {
    "name": "Berkshire Hathaway (GEICO)",
@@ -374,7 +369,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -393,13 +388,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 69,
+   "jobs": 67,
    "error": null,
-   "fetched": 277,
-   "matched": 85,
+   "fetched": 276,
+   "matched": 83,
    "restricted_removed": 4,
-   "unscreened": 5,
-   "listed": 69
+   "unscreened": 3,
+   "listed": 67
   },
   {
    "name": "Visa",
