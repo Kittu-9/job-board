@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T19:57:54Z",
+ "generated_at": "2027-01-01T07:11:47Z",
  "companies": [
   {
    "name": "Amazon",
@@ -8,13 +8,13 @@
    "feed": "amazon",
    "verified": false,
    "state": "ok",
-   "jobs": 330,
+   "jobs": 329,
    "error": null,
-   "fetched": 589,
+   "fetched": 590,
    "matched": 473,
-   "restricted_removed": 88,
+   "restricted_removed": 89,
    "unscreened": 0,
-   "listed": 330
+   "listed": 329
   },
   {
    "name": "Walmart",
@@ -62,9 +62,14 @@
    "careers_url": "https://jobs.cvshealth.com",
    "feed": "workday",
    "verified": false,
-   "state": "failed",
-   "jobs": 31,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cvshealth.wd1.myworkdayjobs.com/wday/cxs/cvshealth/CVS_Health_Careers/jobs"
+   "state": "ok",
+   "jobs": 25,
+   "error": null,
+   "fetched": 84,
+   "matched": 44,
+   "restricted_removed": 0,
+   "unscreened": 22,
+   "listed": 25
   },
   {
    "name": "Berkshire Hathaway (GEICO)",
@@ -132,14 +137,9 @@
    "careers_url": "https://careers.bankofamerica.com",
    "feed": "workday",
    "verified": false,
-   "state": "ok",
+   "state": "failed",
    "jobs": 20,
-   "error": null,
-   "fetched": 62,
-   "matched": 21,
-   "restricted_removed": 0,
-   "unscreened": 6,
-   "listed": 20
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs"
   },
   {
    "name": "Ford",
@@ -281,9 +281,9 @@
    "jobs": 93,
    "error": null,
    "fetched": 291,
-   "matched": 168,
+   "matched": 169,
    "restricted_removed": 0,
-   "unscreened": 88,
+   "unscreened": 89,
    "listed": 93
   },
   {
@@ -374,7 +374,7 @@
    "verified": false,
    "state": "failed",
    "jobs": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://qualcomm.wd5.myworkdayjobs.com/wday/cxs/qualcomm/External/jobs"
   },
   {
    "name": "U.S. Bancorp",
@@ -393,13 +393,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 68,
+   "jobs": 69,
    "error": null,
    "fetched": 277,
    "matched": 85,
    "restricted_removed": 4,
    "unscreened": 5,
-   "listed": 68
+   "listed": 69
   },
   {
    "name": "Visa",
@@ -535,7 +535,7 @@
    "state": "ok",
    "jobs": 11,
    "error": null,
-   "fetched": 21,
+   "fetched": 20,
    "matched": 13,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -550,7 +550,7 @@
    "state": "ok",
    "jobs": 53,
    "error": null,
-   "fetched": 393,
+   "fetched": 394,
    "matched": 53,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -650,7 +650,7 @@
    "state": "ok",
    "jobs": 50,
    "error": null,
-   "fetched": 179,
+   "fetched": 177,
    "matched": 61,
    "restricted_removed": 0,
    "unscreened": 0,
@@ -1200,7 +1200,7 @@
    "state": "ok",
    "jobs": 155,
    "error": null,
-   "fetched": 735,
+   "fetched": 736,
    "matched": 168,
    "restricted_removed": 3,
    "unscreened": 0,
@@ -1313,13 +1313,13 @@
    "feed": "ashby",
    "verified": false,
    "state": "ok",
-   "jobs": 26,
+   "jobs": 24,
    "error": null,
-   "fetched": 66,
-   "matched": 26,
+   "fetched": 63,
+   "matched": 24,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 26
+   "listed": 24
   },
   {
    "name": "Plaid",
