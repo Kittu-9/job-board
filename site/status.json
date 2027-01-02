@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T06:42:35Z",
+ "generated_at": "2027-01-02T18:32:34Z",
  "companies": [
   {
    "name": "Amazon",
@@ -273,13 +273,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 93,
+   "jobs": 92,
    "error": null,
    "fetched": 291,
    "matched": 169,
    "restricted_removed": 0,
    "unscreened": 89,
-   "listed": 93
+   "listed": 92
   },
   {
    "name": "IBM",
@@ -388,13 +388,13 @@
    "feed": "workday",
    "verified": false,
    "state": "ok",
-   "jobs": 67,
+   "jobs": 65,
    "error": null,
-   "fetched": 276,
-   "matched": 83,
+   "fetched": 274,
+   "matched": 80,
    "restricted_removed": 4,
-   "unscreened": 3,
-   "listed": 67
+   "unscreened": 0,
+   "listed": 65
   },
   {
    "name": "Visa",
@@ -613,13 +613,13 @@
    "feed": "smartrecruiters",
    "verified": false,
    "state": "ok",
-   "jobs": 13,
+   "jobs": 14,
    "error": null,
-   "fetched": 293,
-   "matched": 14,
+   "fetched": 294,
+   "matched": 15,
    "restricted_removed": 0,
    "unscreened": 0,
-   "listed": 13
+   "listed": 14
   },
   {
    "name": "Palo Alto Networks",
